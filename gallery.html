@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Project Gallery</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: #f5f1e9;
+            color: #202a32;
+            font-family: Jost, sans-serif
+        }
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 24px 16px 60px
+        }
+
+        a.back {
+            color: #6b4a35
+        }
+
+        h1 {
+            font: 600 2.6rem 'Cormorant Garamond', serif;
+            margin: 24px 0 16px
+        }
+
+        #n {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px
+        }
+
+        #n a {
+            padding: 9px 18px;
+            border: 1px solid #b49a69;
+            color: inherit;
+            text-decoration: none
+        }
+
+        #n a[aria-current] {
+            background: #17283d;
+            color: #fff;
+            border-color: #17283d
+        }
+
+        #g {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr));
+            gap: 12px
+        }
+
+        #g button {
+            padding: 0;
+            border: 0;
+            background: #17283d;
+            aspect-ratio: 3/4;
+            cursor: pointer
+        }
+
+        #g img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block
+        }
+
+        dialog {
+            border: 0;
+            padding: 0;
+            background: none;
+            max-width: 95vw;
+            max-height: 95vh
+        }
+
+        dialog::backdrop {
+            background: rgba(5, 10, 18, .93)
+        }
+
+        dialog img {
+            display: block;
+            max-width: 95vw;
+            max-height: 82vh;
+            margin: auto
+        }
+
+        dialog div {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            padding-top: 12px
+        }
+
+        dialog button {
+            padding: 10px 18px;
+            border: 1px solid #b49a69;
+            background: #17283d;
+            color: #fff;
+            cursor: pointer
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: #fbf9f5;
+            border-bottom: 1px solid rgba(180, 154, 105, .3)
+        }
+
+        .bar {
+            max-width: 1180px;
+            margin: auto;
+            padding: 0 16px;
+            height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px
+        }
+
+        .bar img {
+            height: 58px;
+            width: auto;
+            max-width: 60vw;
+            object-fit: contain;
+            display: block
+        }
+
+        header nav {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 24px;
+            margin: 0
+        }
+
+        header nav a {
+            text-decoration: none;
+            font-size: 15px;
+            color: #17283d
+        }
+
+        #mb {
+            display: none;
+            width: 44px;
+            height: 42px;
+            background: #fff;
+            border: 1px solid #b49a69;
+            border-radius: 8px;
+            font-size: 22px;
+            color: #17283d
+        }
+
+        footer {
+            background: #101f30;
+            color: #b9c0c5;
+            text-align: center;
+            padding: 28px 16px;
+            font-size: 14px;
+            line-height: 2
+        }
+
+        footer a {
+            color: #d2bd91;
+            margin: 0 10px
+        }
+
+        @media(max-width:900px) {
+            #mb {
+                display: block
+            }
+
+            header nav {
+                display: none;
+                position: absolute;
+                top: 76px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                gap: 0;
+                background: #fbf9f5
+            }
+
+            header nav.open {
+                display: flex
+            }
+
+            header nav a {
+                padding: 14px 20px;
+                border-top: 1px solid rgba(180, 154, 105, .2)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="bar"><a href="aesthetic-interior-studio-six-step-process.html" aria-label="Home"><img
+                    src="images/logo1.png" alt="Aesthetic Interior Studio"></a>
+            <nav id="links"><a href="aesthetic-interior-studio-six-step-process.html#services">SERVICES</a><a
+                    href="aesthetic-interior-studio-six-step-process.html#projects">PROJECTS</a><a
+                    href="aesthetic-interior-studio-six-step-process.html#about">ABOUT</a><a
+                    href="aesthetic-interior-studio-six-step-process.html#pricing">ESTIMATE</a><a
+                    href="aesthetic-interior-studio-six-step-process.html#faq">FAQ</a><a
+                    href="aesthetic-interior-studio-six-step-process.html#contact">CONTACT</a></nav><button id="mb"
+                type="button" aria-label="Menu" aria-expanded="false">☰</button>
+        </div>
+    </header>
+    <main>
+        <a class="back" href="aesthetic-interior-studio-six-step-process.html#projects">Back to home</a>
+        <h1 id="h">Our Gallery</h1>
+        <nav id="n"></nav>
+        <div id="g"></div>
+    </main>
+    <footer>
+        <div><a href="tel:+917305395444">+91 73053 95444</a><a href="https://wa.me/917305395444" target="_blank"
+                rel="noopener">WhatsApp</a><a href="https://www.instagram.com/aesthetic_interiorstudio" target="_blank"
+                rel="noopener">Instagram</a></div>© 2026 Aesthetic Interior Studio, Ambattur, Chennai. Website by MW
+        Craft.
+    </footer>
+    <script>document.getElementById('mb').onclick = function () { this.setAttribute('aria-expanded', document.getElementById('links').classList.toggle('open')) };</script>
+
+    <dialog id="d"><img id="big" alt="">
+        <div><button id="pv">Previous</button><button id="x">Close</button><button id="nx">Next</button></div>
+    </dialog>
+    <script>
+        function pimg(i) {
+            var x = ['jpeg', 'png', 'JPG', 'webp'],
+                n = +i.dataset.t || 0;
+
+            if (n < x.length) {
+                i.dataset.t = n + 1;
+                i.src = i.getAttribute('src')
+                    .replace(/\.[^.]+$/, '.' + x[n]);
+            } else {
+                (i.closest('button') || i).remove();
+            }
+        }
+
+        var D = { "hall": { "t": "Living Spaces", "i": ["images/projects/hall.jpg", "images/projects/hall1.jpg", "images/projects/hall2.jpg"] }, "bedroom": { "t": "Bedroom Suites", "i": ["images/projects/room1.jpg", "images/projects/room2.jpg", "images/projects/room3.jpg"] }, "wardrobe": { "t": "Wardrobes & Storage", "i": ["images/Wardrobes & Storage.jpeg"] }, "kitchen": { "t": "Modular Kitchens", "i": ["images/projects/kitchen10.jpg", "images/projects/kitchen12.jpg", "images/projects/kitchen20.jpg", "images/projects/kitchen22.jpg", "images/projects/kitchen31.jpg", "images/projects/kitchen32.jpg", "images/projects/kitchen40.jpg", "images/projects/kitchen42.jpg", "images/projects/kitchen51.jpg", "images/projects/kitchen52.jpg"] }, "washbasin": { "t": "Wash Areas", "i": ["images/projects/wash.jpg"] } }, list = [], at = 0, $ = function (i) { return document.getElementById(i) };
+        function show(i) { at = (i + list.length) % list.length; $('big').src = list[at].src }
+        function draw() {
+            var c = location.hash.slice(1); if (!D[c]) c = '';
+            $('h').textContent = c ? D[c].t : 'Our Gallery';
+            $('n').innerHTML = '';
+            [''].concat(Object.keys(D)).forEach(function (k) { var a = document.createElement('a'); a.href = '#' + k; a.textContent = k ? D[k].t : 'All'; if (k === c) a.setAttribute('aria-current', 'page'); $('n').appendChild(a) });
+            $('g').innerHTML = '';
+            Object.keys(D).forEach(function (k) {
+                if (c && k !== c) return; D[k].i.forEach(function (u) {
+                    var b = document.createElement('button'), m = new Image(); m.alt = D[k].t; m.loading = 'lazy'; m.onerror = function () { pimg(m) }; m.src = u;
+                    b.appendChild(m); b.onclick = function () { list = [].slice.call($('g').querySelectorAll('img')); show(list.indexOf(m)); $('d').showModal() }; $('g').appendChild(b)
+                })
+            })
+        }
+        $('pv').onclick = function () { show(at - 1) }; $('nx').onclick = function () { show(at + 1) }; $('x').onclick = function () { $('d').close() };
+        addEventListener('keydown', function (e) { if ($('d').open) { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1) } });
+        addEventListener('hashchange', draw); draw();
+    </script>
+</body>
+
+</html>

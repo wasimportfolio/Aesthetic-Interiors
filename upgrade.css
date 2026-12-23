@@ -1,0 +1,17 @@
+/* Before we begin (FAQ) */
+#faq{background:#17283d;counter-reset:q}
+#faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);column-gap:64px;align-items:start;align-content:start}
+#faq h2{grid-column:1;grid-row:1/span 6;position:sticky;top:120px;color:#fff;margin:0}
+#faq details{grid-column:2;max-width:none;margin:0 0 14px;padding:0;background:#fbf9f5;border:1px solid transparent;border-radius:14px;counter-increment:q;transition:opacity .8s,transform .8s,border-color .3s}
+#faq details[open],#faq details:hover{border-color:#b49a69}
+#faq summary{align-items:center;justify-content:flex-start;gap:18px;padding:22px 24px;font-size:1.05rem}
+#faq summary::before{content:"0" counter(q);font:600 1.5rem 'Cormorant Garamond',serif;color:#b49a69}
+#faq summary::after{content:"+";margin-left:auto;flex:none;width:34px;height:34px;display:grid;place-items:center;border:1px solid #b49a69;border-radius:50%;transition:transform .3s,background .3s,color .3s}
+#faq details[open] summary::after{content:"+";transform:rotate(45deg);background:#17283d;color:#fff}
+#faq summary::-webkit-details-marker{display:none}
+#faq details p{margin:0;padding:0 24px 24px 66px}
+@media(max-width:800px){#faq .wrap{display:block}#faq h2{position:static;margin-bottom:28px}#faq summary{gap:12px;padding:18px 16px}#faq details p{padding:0 16px 20px 48px}}
+
+/* Smooth scroll */
+html.lenis{scroll-behavior:auto;height:auto}
+.lenis.lenis-stopped{overflow:hidden}
