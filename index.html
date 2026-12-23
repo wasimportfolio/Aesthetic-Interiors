@@ -8,6 +8,7 @@
     <meta name="description"
         content="Interior designers in Ambattur, Chennai. Modular kitchens, wardrobes, TV units and full home interiors. 1000+ projects, 15 year woodwork warranty.">
     <link rel="icon" href="images/logo.png">
+
     <meta name="theme-color" content="#f5f1e9">
     <script
         type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Aesthetic Interior Studio","telephone":"+917305395444","address":{"@type":"PostalAddress","streetAddress":"West Balaji Nagar, 3rd Main Road, Ambattur","addressLocality":"Chennai","addressRegion":"Tamil Nadu","postalCode":"600053","addressCountry":"IN"}}</script>
@@ -167,7 +168,7 @@
             display: flex;
             gap: 24px;
             list-style: none;
-            font-size: 14.5px
+            font-size: 15px
         }
 
         nav a:hover {
@@ -2752,12 +2753,40 @@
 <style>
 header .wrap.nav{max-width:1180px}
 header .nav{height:80px}
-header .hlogo{display:flex;align-items:center;flex:none;overflow:visible}
-header .hlogo .lf{height:56px;width:auto;display:block}
-@media(max-width:1250px){header .hlogo .lf{height:50px}header nav ul{gap:16px}}
-@media(max-width:1100px){header .tools .bk{display:none}header .hlogo .lf{height:46px}}
-@media(max-width:900px){header .nav{height:70px}header nav ul{top:70px}header .hlogo .lf{height:44px}}
-@media(max-width:420px){header .hlogo .lf{height:auto;width:min(200px,calc(100vw - 100px))}}
+header .hlogo{
+    display:flex;
+    align-items:center;
+    flex:none;
+    overflow:visible
+}
+header .hlogo .lf{
+    height:76px;
+    width:auto;
+    display:block
+}
+
+@media(max-width:1250px){
+    header .hlogo .lf{height:60px}
+    header nav ul{gap:16px}
+}
+
+@media(max-width:1100px){
+    header .tools .bk{display:none}
+    header .hlogo .lf{height:54px}
+}
+
+@media(max-width:900px){
+    header .nav{height:70px}
+    header nav ul{top:70px}
+    header .hlogo .lf{height:50px}
+}
+
+@media(max-width:420px){
+    header .hlogo .lf{
+        height:auto;
+        width:min(215px,calc(100vw - 100px))
+    }
+}
 </style>
 
 <style id="ais-mobile-menu-lightbox-upgrade">
@@ -2826,8 +2855,54 @@ header .hlogo .lf{height:56px;width:auto;display:block}
   #project-lightbox .lb-next{right:calc(50% - 60px)}
   #project-lightbox .lb-counter{bottom:25px;padding:7px 10px;font-size:11px}
 }
+
+.hero-category-wrap {
+    margin-top: 22px;
+    max-width: 580px;
+}
+
+.hero-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.35);
+    margin-bottom: 18px;
+}
+
+.hero-categories {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--g);
+    padding-left: 20px;
+}
+
+.hero-categories i {
+    font-style: normal;
+    opacity: .7;
+}
+
+@media(max-width: 480px) {
+    .hero-category-wrap {
+        margin-top: 18px;
+    }
+
+    .hero-categories {
+        gap: 8px;
+        font-size: 9px;
+        letter-spacing: .6px;
+    }
+}
 </style>
 
+<link rel="stylesheet" href="process.css">
+
+<link rel="stylesheet" href="upgrade.css">
 </head>
 
 <body>
@@ -2835,15 +2910,15 @@ header .hlogo .lf{height:56px;width:auto;display:block}
     <div id="bar"></div>
     <header>
         <div class="wrap nav">
-            <a href="#home" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf" src="images/logo-header.png" alt="Aesthetic Interior Studio"></a>
+            <a href="#home" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf" src="images/logo1.png" alt="Aesthetic Interior Studio"></a>
             <nav>
                 <ul id="links">
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#pricing">Estimate</a></li>
+                    <li><a href="#services">SERVICES</a></li>
+                    <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#pricing">ESTIMATE</a></li>
                     <li><a href="#faq">FAQ</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
                 </ul>
             </nav>
             <div class="tools"><button class="btn sm bk hide-m" data-book>Book Appointment</button><button class="menu"
@@ -2862,11 +2937,22 @@ header .hlogo .lf{height:56px;width:auto;display:block}
             <div class="wrap hero-in">
                 <div>
                     <p class="eyebrow">Aesthetic Interior Studio · Chennai</p>
-                    <h1>Spaces that feel like <em>you.</em><br>Details that feel timeless.</h1>
-                    <p class="sub">Considered interiors for the way you live, work and connect. We bring together
-                        thoughtful planning, material clarity and a refined sense of detail.</p>
+                    <h1>Transforming Houses into Beautiful Homes.</h1>
+                    <p class="sub">From thoughtfully designed modular kitchens to complete home interiors, we create personalised spaces that balance aesthetics, functionality and budget.</p>
                     <div class="cta"><a href="#projects" class="btn">Explore our work ↗</a><button class="btn g"
                             data-book>Discuss your project</button></div>
+
+                            <div class="hero-category-wrap">
+    <div class="hero-divider"></div>
+
+    <div class="hero-categories">
+        <span>Residential Interiors</span>
+        <i>/</i>
+        <span>Commercial Spaces</span>
+        <i>/</i>
+        <span>Chennai</span>
+    </div>
+</div>
                 </div>
             </div>
         </section>
@@ -2874,8 +2960,8 @@ header .hlogo .lf{height:56px;width:auto;display:block}
         <div class="stats lt">
             <div class="wrap">
                 <div class="stat"><b><span data-count="1000">1000</span>+</b><span>Projects completed</span></div>
-                <div class="stat"><b><span data-count="10">10</span>+</b><span>Years of experience</span></div>
-                <div class="stat"><b><span data-count="45">45</span></b><span>Days, typical 2BHK handover</span></div>
+                <div class="stat"><b><span data-count="15">15</span>+</b><span>Years of experience</span></div>
+                <div class="stat"><b><span data-count="28">28</span></b><span>Days, typical 2BHK handover</span></div>
                 <div class="stat"><b><span data-count="15">15</span></b><span>Year warranty on woodwork</span></div>
             </div>
         </div>
@@ -2894,50 +2980,50 @@ header .hlogo .lf{height:56px;width:auto;display:block}
                     function and lasting practicality.</p>
                 <div class="g3">
                     <article class="card">
-                        <div class="ph"><img src="images/service-kitchen.jpg" alt="Modular kitchen" loading="lazy"
+                        <div class="ph"><img src="images/service-kitchen.jpg" alt="Modular Kitchens" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>Modular kitchens</h3>
+                            <h3>Modular Kitchens</h3>
                             <p>Intuitive layouts, considered storage and durable finishes.</p>
                         </div>
                     </article>
                     <article class="card">
-                        <div class="ph"><img src="images/service-wardrobe.jpg" alt="Wardrobe design" loading="lazy"
+                        <div class="ph"><img src="images/service-wardrobe.jpg" alt="Wardrobes &amp; Storage" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>Wardrobes</h3>
+                            <h3>Wardrobes &amp; Storage</h3>
                             <p>Storage designed around your room, routine and style.</p>
                         </div>
                     </article>
                     <article class="card">
-                        <div class="ph"><img src="images/service-tv-unit.jpg" alt="TV unit design" loading="lazy"
+                        <div class="ph"><img src="images/service-tv-unit.jpg" alt="TV Units &amp; Wall Panelling" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>TV units</h3>
+                            <h3>TV Units &amp; Wall Panelling</h3>
                             <p>Wall panels, display shelves and concealed wiring for a clean look.</p>
                         </div>
                     </article>
                     <article class="card">
-                        <div class="ph"><img src="images/service-living.jpg" alt="Living room interior" loading="lazy"
+                        <div class="ph"><img src="images/service-pooja.jpg" alt="Pooja Units" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>Living spaces</h3>
-                            <p>Layered lighting, wall details and furniture that belongs.</p>
+                            <h3>Pooja Units</h3>
+                            <p>Calm, crafted prayer spaces with warm wood, carved details and soft lighting.</p>
                         </div>
                     </article>
                     <article class="card">
-                        <div class="ph"><img src="images/service-bedroom.jpg" alt="Bedroom interior" loading="lazy"
+                        <div class="ph"><img src="images/service-ceiling.jpg" alt="False Ceiling &amp; Lighting" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>Bedrooms</h3>
-                            <p>Restful palettes, practical storage and thoughtful details.</p>
+                            <h3>False Ceiling &amp; Lighting</h3>
+                            <p>Clean ceiling designs with layered lighting for comfort and mood.</p>
                         </div>
                     </article>
                     <article class="card">
-                        <div class="ph"><img src="images/service-full-home.jpg" alt="Full home interior" loading="lazy"
+                        <div class="ph"><img src="images/service-full-home.jpg" alt="Complete Home Interiors" loading="lazy"
                                 onerror="this.remove()"></div>
                         <div class="txt">
-                            <h3>Full home interiors</h3>
+                            <h3>Complete Home Interiors</h3>
                             <p>A cohesive design language across your entire home.</p>
                         </div>
                     </article>
@@ -2947,143 +3033,24 @@ header .hlogo .lf{height:56px;width:auto;display:block}
         </section>
 
 <section id="projects" class="alt">
-    <style>
-        /* Project image click */
-        #projects .pim img {
-            cursor: zoom-in;
-            transition: transform .4s ease;
-        }
-
-        #projects .pim:hover img {
-            transform: scale(1.04);
-        }
-
-        /* Lightbox */
-        #project-lightbox {
-            position: fixed;
-            inset: 0;
-            z-index: 99999;
-            background: rgba(8, 12, 20, .96);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 55px 70px;
-        }
-
-        #project-lightbox.active {
-            display: flex;
-        }
-
-        #project-lightbox .lb-image-wrap {
-            width: 100%;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        #project-lightbox img {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-            display: block;
-            border-radius: 3px;
-        }
-
-        #project-lightbox button {
-            position: absolute;
-            border: 0;
-            background: rgba(255,255,255,.12);
-            color: #fff;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: .25s;
-        }
-
-        #project-lightbox button:hover {
-            background: #b99b65;
-            color: #17283d;
-        }
-
-        #project-lightbox .lb-close {
-            top: 18px;
-            right: 25px;
-            width: 45px;
-            height: 45px;
-            font-size: 32px;
-            border-radius: 50%;
-        }
-
-        #project-lightbox .lb-prev,
-        #project-lightbox .lb-next {
-            top: 50%;
-            transform: translateY(-50%);
-            width: 48px;
-            height: 58px;
-            font-size: 32px;
-            border-radius: 5px;
-        }
-
-        #project-lightbox .lb-prev {
-            left: 15px;
-        }
-
-        #project-lightbox .lb-next {
-            right: 15px;
-        }
-
-        #project-lightbox .lb-counter {
-            position: absolute;
-            bottom: 18px;
-            left: 50%;
-            transform: translateX(-50%);
-            color: #fff;
-            font-size: 13px;
-            letter-spacing: 2px;
-        }
-
-        @media(max-width:600px) {
-            #project-lightbox {
-                padding: 55px 12px;
-            }
-
-            #project-lightbox .lb-prev,
-            #project-lightbox .lb-next {
-                width: 36px;
-                height: 45px;
-                font-size: 25px;
-            }
-
-            #project-lightbox .lb-prev {
-                left: 5px;
-            }
-
-            #project-lightbox .lb-next {
-                right: 5px;
-            }
-
-            #project-lightbox .lb-close {
-                top: 10px;
-                right: 10px;
-            }
-        }
-    </style>
-
-    <div class="wrap">
-        <h2>Our Projects</h2>
-
-        <div class="flt" id="flt">
-            <button class="on" data-f="*">All</button>
-            <button data-f="h">Hall interior</button>
-            <button data-f="b">Bedroom</button>
-            <button data-f="k">Kitchen</button>
-            <button data-f="w">Washbasin</button>
-        </div>
-
-        <script>
-            function pimg(i) {
+<style>
+#projects{text-align:center}
+#projects .lead{margin:auto}
+#projects h2::after{margin-inline:auto}
+#projects .pcg{display:flex;flex-wrap:wrap;justify-content:center;gap:40px 20px;margin-top:44px}
+#projects .pa{width:calc(20% - 16px);display:flex;flex-direction:column;align-items:center;color:#17283d;text-decoration:none}
+#projects .arch{display:block;width:100%;aspect-ratio:2/3;padding:8px;border:1px solid #b49a69;border-radius:999px 999px 6px 6px;transition:transform .35s}
+#projects .arch img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 3px 3px;background:#17283d}
+#projects .pa h3{margin:18px 0 2px;font-size:1.45rem;color:#17283d}
+#projects .pa small{color:#6c716f}
+#projects .pa b{margin-top:auto;padding:10px 20px;background:#17283d;color:#fff;font-size:14px;font-weight:500;border-radius:30px;transition:background .3s}
+#projects .pa small{margin-bottom:14px}
+#projects .pa:hover .arch{transform:translateY(-8px)}
+#projects .pa:hover b{background:#b49a69;color:#17283d}
+@media(max-width:900px){#projects .pa{width:calc(33.333% - 14px)}}
+@media(max-width:600px){#projects .pcg{gap:32px 12px}#projects .pa{width:calc(50% - 6px)}#projects .pa h3{font-size:1.2rem}}
+</style>
+<script>function pimg(i) {
                 var x = ['jpeg', 'png', 'JPG', 'webp'],
                     n = +i.dataset.t || 0;
 
@@ -3092,299 +3059,25 @@ header .hlogo .lf{height:56px;width:auto;display:block}
                     i.src = i.getAttribute('src')
                         .replace(/\.[^.]+$/, '.' + x[n]);
                 } else {
-                    i.closest('figure').remove();
+                    (i.closest('button') || i).remove();
                 }
             }
         </script>
-
-        <div class="pgrid" id="gal">
-
-            <figure class="pj" data-c="h">
-                <div class="pim">
-                    <img src="images/projects/hall.jpg"
-                         alt="Hall interior" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Hall interior</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="h">
-                <div class="pim">
-                    <img src="images/projects/hall1.jpg"
-                         alt="Hall interior" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Hall interior</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="h">
-                <div class="pim">
-                    <img src="images/projects/hall2.jpg"
-                         alt="Hall interior" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Hall interior</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="b">
-                <div class="pim">
-                    <img src="images/projects/room1.jpg"
-                         alt="Bedroom" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Bedroom</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="b">
-                <div class="pim">
-                    <img src="images/projects/room2.jpg"
-                         alt="Bedroom" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Bedroom</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="b">
-                <div class="pim">
-                    <img src="images/projects/room3.jpg"
-                         alt="Bedroom" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Bedroom</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen10.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen12.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen20.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen22.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen31.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen32.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen40.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen42.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen51.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="k">
-                <div class="pim">
-                    <img src="images/projects/kitchen52.jpg"
-                         alt="Kitchen" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Kitchen</h3></figcaption>
-            </figure>
-
-            <figure class="pj" data-c="w">
-                <div class="pim">
-                    <img src="images/projects/wash.jpg"
-                         alt="Washbasin" loading="lazy"
-                         onerror="pimg(this)">
-                </div>
-                <figcaption><h3>Washbasin</h3></figcaption>
-            </figure>
-
-        </div>
-
-        <!-- Lightbox -->
-        <div id="project-lightbox" aria-hidden="true">
-            <button class="lb-close" type="button"
-                    aria-label="Close">&times;</button>
-
-            <button class="lb-prev" type="button"
-                    aria-label="Previous image">&#8249;</button>
-
-            <div class="lb-image-wrap">
-                <img src="" alt="Project full image">
-            </div>
-
-            <button class="lb-next" type="button"
-                    aria-label="Next image">&#8250;</button>
-
-            <div class="lb-counter"></div>
-        </div>
-
-        <p style="margin-top:28px">
-            <a class="btn g"
-               href="https://www.instagram.com/aesthetic_interiorstudio"
-               target="_blank" rel="noopener">
-                See daily site work on Instagram
-            </a>
-        </p>
-    </div>
-
-    <script>
-        (function () {
-            const gallery = document.getElementById('gal');
-            const lightbox = document.getElementById('project-lightbox');
-            const lbImage = lightbox.querySelector('img');
-            const counter = lightbox.querySelector('.lb-counter');
-
-            let currentIndex = 0;
-            let images = [];
-
-            function getVisibleImages() {
-                return Array.from(
-                    gallery.querySelectorAll('.pj:not(.hide) .pim img')
-                ).filter(img =>
-                    img.complete && img.naturalWidth > 0
-                );
-            }
-
-            function showImage(index) {
-                images = getVisibleImages();
-
-                if (!images.length) return;
-
-                currentIndex = (index + images.length) % images.length;
-
-                const selected = images[currentIndex];
-
-                lbImage.src = selected.src;
-                lbImage.alt = selected.alt || 'Project image';
-
-                counter.textContent =
-                    (currentIndex + 1) + ' / ' + images.length;
-            }
-
-            function openLightbox(img) {
-                images = getVisibleImages();
-                currentIndex = images.indexOf(img);
-
-                if (currentIndex < 0) return;
-
-                showImage(currentIndex);
-
-                lightbox.classList.add('active');
-                lightbox.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-
-                lightbox.querySelector('.lb-close').focus();
-            }
-
-            function closeLightbox() {
-                lightbox.classList.remove('active');
-                lightbox.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-                lbImage.src = '';
-            }
-
-            gallery.addEventListener('click', function (e) {
-                const img = e.target.closest('.pim img');
-
-                if (img) {
-                    openLightbox(img);
-                }
-            });
-
-            lightbox.querySelector('.lb-close')
-                .addEventListener('click', closeLightbox);
-
-            lightbox.querySelector('.lb-prev')
-                .addEventListener('click', function () {
-                    showImage(currentIndex - 1);
-                });
-
-            lightbox.querySelector('.lb-next')
-                .addEventListener('click', function () {
-                    showImage(currentIndex + 1);
-                });
-
-            lightbox.addEventListener('click', function (e) {
-                if (e.target === lightbox) {
-                    closeLightbox();
-                }
-            });
-
-            document.addEventListener('keydown', function (e) {
-                if (!lightbox.classList.contains('active')) return;
-
-                if (e.key === 'Escape') {
-                    closeLightbox();
-                }
-
-                if (e.key === 'ArrowRight') {
-                    showImage(currentIndex + 1);
-                }
-
-                if (e.key === 'ArrowLeft') {
-                    showImage(currentIndex - 1);
-                }
-            });
-
-        })();
-    </script>
+<div class="wrap">
+<h2>Our Projects</h2>
+<p class="lead">Tap any space to see photos of our work.</p>
+<div class="pcg">
+<a class="pa" href="gallery.html#hall"><span class="arch"><img src="images/hall-interior.jpeg" alt="Living Spaces" loading="lazy" onerror="pimg(this)"></span><h3>Living Spaces</h3><small>3 photos</small><b>View photos</b></a>
+<a class="pa" href="gallery.html#bedroom"><span class="arch"><img src="images/projects/room1.jpg" alt="Bedroom Suites" loading="lazy" onerror="pimg(this)"></span><h3>Bedroom Suites</h3><small>3 photos</small><b>View photos</b></a>
+<a class="pa" href="gallery.html#wardrobe"><span class="arch"><img src="images/Wardrobes &amp; Storage.jpeg" alt="Wardrobes &amp; Storage" loading="lazy" onerror="pimg(this)"></span><h3>Wardrobes &amp; Storage</h3><small>1 photo</small><b>View photos</b></a>
+<a class="pa" href="gallery.html#kitchen"><span class="arch"><img src="images/projects/kitchen10.jpg" alt="Modular Kitchens" loading="lazy" onerror="pimg(this)"></span><h3>Modular Kitchens</h3><small>10 photos</small><b>View photos</b></a>
+<a class="pa" href="gallery.html#washbasin"><span class="arch"><img src="images/projects/wash.jpg" alt="Wash Areas" loading="lazy" onerror="pimg(this)"></span><h3>Wash Areas</h3><small>1 photo</small><b>View photos</b></a>
+</div>
+<p style="margin-top:28px"><a class="btn g" href="gallery.html">View full gallery</a></p>
+</div>
 </section>
 
-        <section id="materials">
+<section id="materials">
             <div class="wrap">
                 <h2>Materials that define quality</h2>
                 <p class="lead">Trusted brands. Lasting interiors.</p>
@@ -3425,7 +3118,26 @@ header .hlogo .lf{height:56px;width:auto;display:block}
         </section>
 
 
-        <section>
+
+        <section id="about" class="alt">
+            <div class="wrap about">
+                <div class="ph"><img src="images/about1.jpg" alt="Our design team at work" loading="lazy"
+                        onerror="this.remove()"></div>
+                <div>
+                    <h2>Good design is felt in the everyday</h2>
+                    <p class="lead">We have delivered over a thousand interiors, and we still visit every site
+                        ourselves. What you approve in the design is what you get at handover.</p>
+                    <ul>
+                        <li><b>Transparent pricing.</b> A written quote with materials and brands listed.</li>
+                        <li><b>Quality materials.</b> Plywood from Sharon and CenturyPly, Merino laminates, Ebco
+                            hardware and more. <a href="#materials">See our materials</a></li>
+                        <li><b>On-time handover.</b> Clear timeline shared before work starts.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+                <section>
             <div class="wrap ba">
                 <div>
                     <h2>Before and after</h2>
@@ -3439,24 +3151,6 @@ header .hlogo .lf{height:56px;width:auto;display:block}
                     <em class="l1">Before</em><em class="l2">After</em>
                     <div class="ln" id="ln"></div><input type="range" min="0" max="100" value="50" id="rg"
                         aria-label="Before and after slider">
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="alt">
-            <div class="wrap about">
-                <div class="ph"><img src="images/about.jpg" alt="Our design team at work" loading="lazy"
-                        onerror="this.remove()"></div>
-                <div>
-                    <h2>Good design is felt in the everyday</h2>
-                    <p class="lead">We have delivered over a thousand interiors, and we still visit every site
-                        ourselves. What you approve in the design is what you get at handover.</p>
-                    <ul>
-                        <li><b>Transparent pricing.</b> A written quote with materials and brands listed.</li>
-                        <li><b>Quality materials.</b> Plywood from Sharon and CenturyPly, Merino laminates, Ebco
-                            hardware and more. <a href="#materials">See our materials</a></li>
-                        <li><b>On-time handover.</b> Clear timeline shared before work starts.</li>
-                    </ul>
                 </div>
             </div>
         </section>
@@ -3519,50 +3213,7 @@ header .hlogo .lf{height:56px;width:auto;display:block}
             </div>
         </section>
 
-        <section id="process" class="lt">
-            <div class="wrap">
-                <h2>From first conversation to final detail</h2>
-                <p class="lead">A clear, collaborative process keeps decisions organised and expectations aligned.</p>
-                <div class="steps">
-                    <div class="step">
-                        <div class="ph"><span class="ic"><svg viewBox="0 0 24 24">
-                                    <path d="M3 17L17 3l4 4L7 21z" />
-                                    <path d="M7 13l2 2M10 10l2 2M13 7l2 2" />
-                                </svg></span><img src="images/step-1.jpg" alt="Consultation" loading="lazy"
-                                onerror="this.remove()"></div><em>1</em>
-                        <h3>Consultation</h3>
-                        <p>We visit your home, listen to your needs and take measurements.</p>
-                    </div>
-                    <div class="step">
-                        <div class="ph"><span class="ic"><svg viewBox="0 0 24 24">
-                                    <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" />
-                                    <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
-                                </svg></span><img src="images/step-2.jpg" alt="Design and quote" loading="lazy"
-                                onerror="this.remove()"></div><em>2</em>
-                        <h3>Design and quote</h3>
-                        <p>You see 3D designs and a detailed quote before you commit.</p>
-                    </div>
-                    <div class="step">
-                        <div class="ph"><span class="ic"><svg viewBox="0 0 24 24">
-                                    <path
-                                        d="M14.5 5.5a4 4 0 0 0-5 5L3 17l4 4 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z" />
-                                </svg></span><img src="images/step-3.jpg" alt="Build and install" loading="lazy"
-                                onerror="this.remove()"></div><em>3</em>
-                        <h3>Build and install</h3>
-                        <p>Factory-finished woodwork is installed on site by our own team.</p>
-                    </div>
-                    <div class="step">
-                        <div class="ph"><span class="ic"><svg viewBox="0 0 24 24">
-                                    <circle cx="8" cy="14" r="4" />
-                                    <path d="M11 11l9-8M16 6l3 3M14 8l2 2" />
-                                </svg></span><img src="images/step-4.jpg" alt="Handover" loading="lazy"
-                                onerror="this.remove()"></div><em>4</em>
-                        <h3>Handover</h3>
-                        <p>We inspect every detail with you, then hand over the keys.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+       
 
         <section id="start-price">
             <div class="wrap">
@@ -3596,6 +3247,79 @@ header .hlogo .lf{height:56px;width:auto;display:block}
                 </div>
             </div>
         </section>
+
+
+         <section id="process" class="lt">
+    <div class="wrap">
+        <span class="process-kicker">HOW WE WORK</span>
+        <h2>A clear journey from idea to handover.</h2>
+        <p class="lead">A thoughtful, step-by-step process keeps every decision clear and every detail considered.</p>
+
+        <div class="steps">
+            <article class="step">
+                <div class="ph">
+                    <img src="images/step-1.jpg"
+                         alt="Interior designer discussing a home interior with a client" loading="lazy">
+                    <span class="step-number">01</span>
+                </div>
+                <h3>Consultation</h3>
+                <p>We understand your needs, preferred style, site conditions and working budget.</p>
+            </article>
+
+            <article class="step">
+                <div class="ph">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85"
+                         alt="Architect reviewing plans and measurements" loading="lazy">
+                    <span class="step-number">02</span>
+                </div>
+                <h3>Measurements</h3>
+                <p>We review the site, take accurate dimensions and understand the space.</p>
+            </article>
+
+            <article class="step">
+                <div class="ph">
+                    <img src="images/step-3.jpg"
+                         alt="Contemporary interior design concept" loading="lazy">
+                    <span class="step-number">03</span>
+                </div>
+                <h3>Design</h3>
+                <p>Layouts, 3D concepts, materials and finish selections take shape.</p>
+            </article>
+
+            <article class="step">
+                <div class="ph">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85"
+                         alt="Project quotation and planning documents" loading="lazy">
+                    <span class="step-number">04</span>
+                </div>
+                <h3>Quotation</h3>
+                <p>We confirm the scope, materials, brands, specifications and project estimate.</p>
+            </article>
+
+            <article class="step">
+                <div class="ph">
+                    <img src="images/step-4.jpeg"
+                         alt="Interior fit-out and installation work" loading="lazy">
+                    <span class="step-number">05</span>
+                </div>
+                <h3>Execution</h3>
+                <p>Our team carries out production and installation with regular quality checks.</p>
+            </article>
+
+            <article class="step">
+                <div class="ph">
+                    <img src="images/step-6.jpeg"
+                         alt="Completed premium home interior ready for handover" loading="lazy">
+                    <span class="step-number">06</span>
+                </div>
+                <h3>Handover</h3>
+                <p>We review the finished work with you and hand over your completed space.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+
         <section id="pricing">
             <div class="wrap est">
                 <div>
@@ -3779,7 +3503,7 @@ header .hlogo .lf{height:56px;width:auto;display:block}
                 function wa(t) { window.open('https://wa.me/' + NO + '?text=' + encodeURIComponent(t), '_blank') }
                 var H = document.querySelector('.hero');
                 /* gallery filter */
-                $('flt').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; document.querySelectorAll('#flt button').forEach(function (x) { x.classList.toggle('on', x == b) }); document.querySelectorAll('#gal .pj').forEach(function (p) { p.classList.toggle('hide', b.dataset.f != '*' && p.dataset.c != b.dataset.f) }) };
+                
                 /* before-after */
                 function ba(v) { $('af').style.clipPath = 'inset(0 0 0 ' + v + '%)'; $('ln').style.left = v + '%' } var baU = 0; $('rg').oninput = function () { baU = 1; ba(this.value) }; function sweep() { var t = null; (function f(ts) { if (baU) return; t = t || ts; var k = Math.min((ts - t) / 2800, 1), v = 50 + 36 * Math.sin(k * 6.2832) * (1 - k * .4); $('rg').value = v; ba(v); if (k < 1) requestAnimationFrame(f) })(performance.now()) }
                 /* estimator: lakhs per BHK at Essential level. CONFIRM WITH CLIENT */
@@ -3858,6 +3582,8 @@ header .hlogo .lf{height:56px;width:auto;display:block}
   }
 })();
 </script>
+
+<script src="upgrade.js"></script>
 
 </body>
 
