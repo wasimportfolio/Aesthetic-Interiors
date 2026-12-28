@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Project Gallery</title>
+    <title>2 BHK &amp; 3 BHK Interior Gallery, Chennai | Aesthetic Interior Studio</title>
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500&display=swap"
         rel="stylesheet">
@@ -53,8 +53,8 @@
 
         #g {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr));
-            gap: 12px
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+            gap: 16px
         }
 
         #g button {
@@ -110,158 +110,467 @@
             position: sticky;
             top: 0;
             z-index: 10;
-            background: #fbf9f5;
-            border-bottom: 1px solid rgba(180, 154, 105, .3)
+            background: rgba(251, 249, 245, .94);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(180, 154, 105, .28)
         }
 
-        .bar {
+        .nav {
             max-width: 1180px;
             margin: auto;
-            padding: 0 16px;
-            height: 76px;
+            padding: 0 20px;
+            height: 80px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 16px
+            gap: 14px
         }
 
-        .bar img {
-            height: 58px;
+        .hlogo {
+            flex: none
+        }
+
+        .hlogo .lf {
+            height: 76px;
             width: auto;
-            max-width: 60vw;
-            object-fit: contain;
             display: block
         }
 
-        header nav {
+        #links {
             display: flex;
-            flex-wrap: nowrap;
             gap: 24px;
-            margin: 0
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-size: 15px
         }
 
-        header nav a {
+        #links a {
             text-decoration: none;
-            font-size: 15px;
-            color: #17283d
+            color: #17283d;
+            white-space: nowrap
         }
 
-        #mb {
+        #links a:hover {
+            color: #b49a69
+        }
+
+        .bk {
+            padding: 8px 16px;
+            background: #b49a69;
+            color: #17283d;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap
+        }
+
+        .menu {
             display: none;
             width: 44px;
             height: 42px;
             background: #fff;
-            border: 1px solid #b49a69;
-            border-radius: 8px;
-            font-size: 22px;
-            color: #17283d
+            border: 1px solid rgba(180, 154, 105, .55);
+            border-radius: 9px;
+            font-size: 23px;
+            color: #17283d;
+            cursor: pointer
         }
 
         footer {
             background: #101f30;
             color: #b9c0c5;
+            border-top: 1px solid rgba(23, 40, 61, .15);
+            padding: 28px 16px 30px;
             text-align: center;
-            padding: 28px 16px;
-            font-size: 14px;
-            line-height: 2
+            font-size: 14px
         }
 
-        footer a {
-            color: #d2bd91;
-            margin: 0 10px
+        .info {
+            margin: 0 0 24px;
+            line-height: 1.7
         }
 
-        @media(max-width:900px) {
-            #mb {
+        .info p {
+            margin: 0 0 6px
+        }
+
+        @media(max-width:1250px) {
+            .hlogo .lf {
+                height: 60px
+            }
+
+            #links {
+                gap: 16px
+            }
+        }
+
+        @media(max-width:1100px) {
+            .bk {
+                display: none
+            }
+
+            .menu {
                 display: block
             }
 
-            header nav {
+            .hlogo .lf {
+                height: 54px
+            }
+
+            #links {
                 display: none;
                 position: absolute;
-                top: 76px;
+                top: 100%;
                 left: 0;
                 right: 0;
                 flex-direction: column;
                 gap: 0;
-                background: #fbf9f5
+                padding: 10px 18px 16px;
+                background: #faf8f3
             }
 
-            header nav.open {
+            #links.open {
                 display: flex
             }
 
-            header nav a {
-                padding: 14px 20px;
-                border-top: 1px solid rgba(180, 154, 105, .2)
+            #links a {
+                display: block;
+                padding: 14px 10px;
+                border-bottom: 1px solid rgba(180, 154, 105, .18)
             }
+        }
+
+        @media(max-width:900px) {
+            .nav {
+                height: 70px
+            }
+
+            .hlogo .lf {
+                height: 50px
+            }
+        }
+
+        @media(max-width:600px) {
+            #g {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px
+            }
+        }
+
+        @media(max-width:420px) {
+            .hlogo .lf {
+                height: auto;
+                width: min(215px, calc(100vw - 100px))
+            }
+        }
+
+        /* premium gallery */
+        main {
+            padding-top: 48px;
+            padding-bottom: 90px
+        }
+
+        a.back {
+            font-size: 14px;
+            text-decoration: none;
+            color: #8a7444
+        }
+
+        h1 {
+            text-align: center;
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            color: #17283d;
+            margin: 8px 0 6px
+        }
+
+        .info {
+            text-align: center;
+            color: #6c716f;
+            margin-bottom: 28px
+        }
+
+        .info::after {
+            content: "";
+            display: block;
+            width: 70px;
+            height: 1px;
+            background: #b49a69;
+            margin: 18px auto 0
+        }
+
+        #n {
+            justify-content: center;
+            margin-bottom: 40px
+        }
+
+        #n a {
+            border-radius: 40px;
+            font-size: 14px;
+            transition: background .25s, color .25s
+        }
+
+        #n a:hover {
+            background: #b49a69;
+            color: #17283d
+        }
+
+
+        #g {
+            display: block;
+            columns: 3 300px;
+            column-gap: 28px
+        }
+
+        #g figure {
+            break-inside: avoid;
+            margin: 0 0 40px
+        }
+
+        #g figcaption {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+            padding: 0 0 10px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #b49a69
+        }
+
+        #g figcaption b {
+            font: 600 1.5rem 'Cormorant Garamond', serif;
+            color: #17283d
+        }
+
+        #g figcaption span {
+            font-size: 13px;
+            color: #8a7444;
+            letter-spacing: 1px
+        }
+
+        #g button {
+            display: block;
+            width: 100%;
+            aspect-ratio: auto;
+            background: none;
+            overflow: hidden;
+            box-shadow: 0 16px 36px rgba(23, 40, 61, .16)
+        }
+
+        #g img {
+            height: auto;
+            transition: transform .7s
+        }
+
+        #g button:hover img {
+            transform: scale(1.04)
+        }
+
+        @media(max-width:600px) {
+            #g {
+                columns: 2;
+                column-gap: 12px
+            }
+
+            #g figure {
+                margin-bottom: 24px
+            }
+
+            #g figcaption b {
+                font-size: 1.1rem
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            #g img {
+                transition: none
+            }
+        }
+
+        /* lightbox */
+        dialog img {
+            max-height: 72vh
+        }
+
+        #cap {
+            margin: 12px 0 0;
+            text-align: center;
+            color: #e9dfca;
+            font-size: 14px
+        }
+
+        dialog div {
+            flex-wrap: wrap;
+            gap: 10px
+        }
+
+        #wa {
+            flex-basis: 100%;
+            max-width: 260px;
+            text-align: center;
+            padding: 11px 18px;
+            background: #b49a69;
+            color: #17283d;
+            font-weight: 500;
+            text-decoration: none
         }
     </style>
 </head>
 
 <body>
     <header>
-        <div class="bar"><a href="aesthetic-interior-studio-six-step-process.html" aria-label="Home"><img
+        <div class="wrap nav">
+            <a href="index.html" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf"
                     src="images/logo1.png" alt="Aesthetic Interior Studio"></a>
-            <nav id="links"><a href="aesthetic-interior-studio-six-step-process.html#services">SERVICES</a><a
-                    href="aesthetic-interior-studio-six-step-process.html#projects">PROJECTS</a><a
-                    href="aesthetic-interior-studio-six-step-process.html#about">ABOUT</a><a
-                    href="aesthetic-interior-studio-six-step-process.html#pricing">ESTIMATE</a><a
-                    href="aesthetic-interior-studio-six-step-process.html#faq">FAQ</a><a
-                    href="aesthetic-interior-studio-six-step-process.html#contact">CONTACT</a></nav><button id="mb"
-                type="button" aria-label="Menu" aria-expanded="false">☰</button>
+            <nav>
+                <ul id="links">
+                    <li><a href="index.html#services">SERVICES</a></li>
+                    <li><a href="index.html#projects">PROJECTS</a></li>
+                    <li><a href="index.html#about">ABOUT</a></li>
+                    <li><a href="index.html#pricing">ESTIMATE</a></li>
+                    <li><a href="index.html#faq">FAQ</a></li>
+                    <li><a href="index.html#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+            <div class="tools"><a class="bk" href="index.html#contact">Book Appointment</a><button class="menu"
+                    type="button" aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="links">☰</button></div>
         </div>
     </header>
     <main>
-        <a class="back" href="aesthetic-interior-studio-six-step-process.html#projects">Back to home</a>
+        <a class="back" href="index.html#projects">Back to home</a>
         <h1 id="h">Our Gallery</h1>
-        <nav id="n"></nav>
-        <div id="g"></div>
+        <nav id="n">
+    <a href="#">All</a>
+    <a href="#hall">Living Spaces</a>
+    <a href="#bedroom">Bedroom Suites</a>
+    <a href="#wardrobe">Wardrobes &amp; Storage</a>
+    <a href="#kitchen">Modular Kitchens</a>
+    <a href="#washbasin">Wash Areas</a>
+</nav>
+<p class="info">2 BHK &amp; 3 BHK home interiors across Chennai</p>
+<div id="g">
+
+    <!-- LIVING -->
+    <figure data-cat="hall"><figcaption><b>Ambattur</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/hall.jpg" alt="Living Spaces, 2 BHK in Ambattur" loading="lazy"></button></figure>
+    <figure data-cat="hall"><figcaption><b>Anna Nagar</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/hall1.jpg" alt="Living Spaces, 3 BHK in Anna Nagar" loading="lazy"></button></figure>
+    <figure data-cat="hall"><figcaption><b>Mogappair</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/hall2.jpg" alt="Living Spaces, 2 BHK in Mogappair" loading="lazy"></button></figure>
+
+    <!-- BEDROOM -->
+    <figure data-cat="bedroom"><figcaption><b>Korattur</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/room1.jpg" alt="Bedroom Suites, 3 BHK in Korattur" loading="lazy"></button></figure>
+    <figure data-cat="bedroom"><figcaption><b>Padi</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/room2.jpg" alt="Bedroom Suites, 2 BHK in Padi" loading="lazy"></button></figure>
+    <figure data-cat="bedroom"><figcaption><b>Avadi</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/room3.jpg" alt="Bedroom Suites, 3 BHK in Avadi" loading="lazy"></button></figure>
+
+    <!-- WARDROBE -->
+    <figure data-cat="wardrobe"><figcaption><b>Porur</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/Wardrobes & Storage.jpeg" alt="Wardrobes & Storage, 2 BHK in Porur" loading="lazy"></button></figure>
+
+    <!-- KITCHEN -->
+    <figure data-cat="kitchen"><figcaption><b>Poonamallee</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen10.jpg" alt="Modular Kitchens, 3 BHK in Poonamallee" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Velachery</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen12.jpg" alt="Modular Kitchens, 2 BHK in Velachery" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>OMR</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen20.jpg" alt="Modular Kitchens, 3 BHK in OMR" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Kolathur</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen22.jpg" alt="Modular Kitchens, 2 BHK in Kolathur" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Villivakkam</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen31.jpg" alt="Modular Kitchens, 3 BHK in Villivakkam" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Thirumullaivoyal</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen32.jpg" alt="Modular Kitchens, 2 BHK in Thirumullaivoyal" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Nolambur</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen40.jpg" alt="Modular Kitchens, 3 BHK in Nolambur" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Maduravoyal</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen42.jpg" alt="Modular Kitchens, 2 BHK in Maduravoyal" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Valasaravakkam</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen51.jpg" alt="Modular Kitchens, 3 BHK in Valasaravakkam" loading="lazy"></button></figure>
+    <figure data-cat="kitchen"><figcaption><b>Iyyappanthangal</b><span>2 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/kitchen52.jpg" alt="Modular Kitchens, 2 BHK in Iyyappanthangal" loading="lazy"></button></figure>
+
+    <!-- WASH AREA -->
+    <figure data-cat="washbasin"><figcaption><b>Perambur</b><span>3 BHK</span></figcaption>
+        <button type="button"><img src="images/projects/wash.jpg" alt="Wash Areas, 3 BHK in Perambur" loading="lazy"></button></figure>
+</div>
     </main>
-    <footer>
-        <div><a href="tel:+917305395444">+91 73053 95444</a><a href="https://wa.me/917305395444" target="_blank"
-                rel="noopener">WhatsApp</a><a href="https://www.instagram.com/aesthetic_interiorstudio" target="_blank"
-                rel="noopener">Instagram</a></div>© 2026 Aesthetic Interior Studio, Ambattur, Chennai. Website by MW
-        Craft.
-    </footer>
-    <script>document.getElementById('mb').onclick = function () { this.setAttribute('aria-expanded', document.getElementById('links').classList.toggle('open')) };</script>
+    <footer>&copy; 2026 Aesthetic Interior Studio, Ambattur, Chennai. Website by MW Craft.</footer>
+    <script>
+        (function () {
+            var m = document.querySelector('header .menu'), l = document.getElementById('links');
+            m.onclick = function () {
+                var o = l.classList.toggle('open');
+                m.setAttribute('aria-expanded', o); m.textContent = o ? '×' : '☰';
+            };
+        })();
+    </script>
 
     <dialog id="d"><img id="big" alt="">
-        <div><button id="pv">Previous</button><button id="x">Close</button><button id="nx">Next</button></div>
+        <p id="cap" aria-live="polite"></p>
+        <div><button id="pv">Previous</button><button id="x">Close</button><button id="nx">Next</button><a id="wa"
+                target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
     </dialog>
     <script>
-        function pimg(i) {
-            var x = ['jpeg', 'png', 'JPG', 'webp'],
-                n = +i.dataset.t || 0;
+    var list = [], at = 0, $ = function (i) { return document.getElementById(i) };
+    var imgs = [].slice.call(document.querySelectorAll('#g img'));
 
-            if (n < x.length) {
-                i.dataset.t = n + 1;
-                i.src = i.getAttribute('src')
-                    .replace(/\.[^.]+$/, '.' + x[n]);
-            } else {
-                (i.closest('button') || i).remove();
-            }
-        }
+    // .jpg illana vera extension try pannum
+    function pimg(i) {
+        var x = ['jpeg', 'png', 'JPG', 'webp'], n = +i.dataset.t || 0;
+        if (n < x.length) {
+            i.dataset.t = n + 1;
+            i.src = i.getAttribute('src').replace(/\.[^.]+$/, '.' + x[n]);
+        } else i.closest('figure').remove();
+    }
+    imgs.forEach(function (m) {
+        m.onerror = function () { pimg(m) };
+        if (m.complete && !m.naturalWidth) pimg(m);
+        m.parentNode.onclick = function () {
+            list = [].slice.call(document.querySelectorAll('#g figure:not([hidden]) img'));
+            show(list.indexOf(m)); $('d').showModal();
+        };
+    });
 
-        var D = { "hall": { "t": "Living Spaces", "i": ["images/projects/hall.jpg", "images/projects/hall1.jpg", "images/projects/hall2.jpg"] }, "bedroom": { "t": "Bedroom Suites", "i": ["images/projects/room1.jpg", "images/projects/room2.jpg", "images/projects/room3.jpg"] }, "wardrobe": { "t": "Wardrobes & Storage", "i": ["images/Wardrobes & Storage.jpeg"] }, "kitchen": { "t": "Modular Kitchens", "i": ["images/projects/kitchen10.jpg", "images/projects/kitchen12.jpg", "images/projects/kitchen20.jpg", "images/projects/kitchen22.jpg", "images/projects/kitchen31.jpg", "images/projects/kitchen32.jpg", "images/projects/kitchen40.jpg", "images/projects/kitchen42.jpg", "images/projects/kitchen51.jpg", "images/projects/kitchen52.jpg"] }, "washbasin": { "t": "Wash Areas", "i": ["images/projects/wash.jpg"] } }, list = [], at = 0, $ = function (i) { return document.getElementById(i) };
-        function show(i) { at = (i + list.length) % list.length; $('big').src = list[at].src }
-        function draw() {
-            var c = location.hash.slice(1); if (!D[c]) c = '';
-            $('h').textContent = c ? D[c].t : 'Our Gallery';
-            $('n').innerHTML = '';
-            [''].concat(Object.keys(D)).forEach(function (k) { var a = document.createElement('a'); a.href = '#' + k; a.textContent = k ? D[k].t : 'All'; if (k === c) a.setAttribute('aria-current', 'page'); $('n').appendChild(a) });
-            $('g').innerHTML = '';
-            Object.keys(D).forEach(function (k) {
-                if (c && k !== c) return; D[k].i.forEach(function (u) {
-                    var b = document.createElement('button'), m = new Image(); m.alt = D[k].t; m.loading = 'lazy'; m.onerror = function () { pimg(m) }; m.src = u;
-                    b.appendChild(m); b.onclick = function () { list = [].slice.call($('g').querySelectorAll('img')); show(list.indexOf(m)); $('d').showModal() }; $('g').appendChild(b)
-                })
-            })
-        }
-        $('pv').onclick = function () { show(at - 1) }; $('nx').onclick = function () { show(at + 1) }; $('x').onclick = function () { $('d').close() };
-        addEventListener('keydown', function (e) { if ($('d').open) { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1) } });
-        addEventListener('hashchange', draw); draw();
-    </script>
+    function show(i) {
+        at = (i + list.length) % list.length;
+        var m = list[at], f = m.closest('figure');
+        $('big').src = m.src; $('big').alt = m.alt;
+        $('cap').textContent = f.querySelector('b').textContent + ', ' + f.querySelector('span').textContent + ' (' + (at + 1) + ' / ' + list.length + ')';
+        $('wa').href = 'https://wa.me/917305395444?text=' + encodeURIComponent('Hi Aesthetic Interior Studio, I want a design like this (' + m.alt + '): ' + m.src);
+    }
+
+    function draw() {
+        var c = location.hash.slice(1), title = 'Our Gallery';
+        if (!document.querySelector('#g [data-cat="' + c + '"]')) c = '';
+        [].forEach.call($('n').children, function (a) {
+            if (a.getAttribute('href') === '#' + c) {
+                a.setAttribute('aria-current', 'page');
+                if (c) title = a.textContent;
+            } else a.removeAttribute('aria-current');
+        });
+        [].forEach.call($('g').children, function (f) { f.hidden = !!c && f.dataset.cat !== c });
+        $('h').textContent = title;
+    }
+
+    var sx = 0, sy = 0;
+    $('d').addEventListener('touchstart', function (e) { sx = e.changedTouches[0].clientX; sy = e.changedTouches[0].clientY }, { passive: true });
+    $('d').addEventListener('touchend', function (e) {
+        var x = e.changedTouches[0].clientX - sx, y = e.changedTouches[0].clientY - sy;
+        if (Math.abs(x) > 50 && Math.abs(x) > Math.abs(y)) show(at + (x < 0 ? 1 : -1));
+    }, { passive: true });
+    $('pv').onclick = function () { show(at - 1) };
+    $('nx').onclick = function () { show(at + 1) };
+    $('x').onclick = function () { $('d').close() };
+    addEventListener('keydown', function (e) {
+        if ($('d').open) { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); }
+    });
+    addEventListener('hashchange', draw); draw();
+</script>
 </body>
 
 </html>
