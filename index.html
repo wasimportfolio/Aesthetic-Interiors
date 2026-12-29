@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Aesthetic Interior Studio | Interior Designers in Ambattur, Chennai</title>
     <meta name="description"
-        content="Interior designers in Ambattur, Chennai. Modular kitchens, wardrobes, TV units and full home interiors. 1000+ projects, 15 year woodwork warranty.">
+        content="Interior designers in Ambattur, Chennai. Modular kitchens, wardrobes, TV units and full home interiors. 750+ projects, 15 Years of Quality Assurance.">
     <link rel="icon" href="images/logo.png">
 
     <meta name="theme-color" content="#f5f1e9">
@@ -668,6 +668,14 @@
         .about .ph {
             aspect-ratio: 4/5
         }
+
+        .about .kicker { color: #8a7245; font-size: 12px; font-weight: 700; letter-spacing: 1px; margin-bottom: 14px }
+        .about h2::after { content: ""; display: block; width: 64px; height: 2px; background: #b49a69; margin: 16px 0 }
+        .about h2 + p, .about h2 ~ p { margin-bottom: 14px }
+        .about blockquote { color: #8a7245; font-style: italic; font-size: 17px; line-height: 1.6; margin: 20px 0 }
+        .about .sign { border-top: 1px solid var(--l); padding-top: 20px }
+        .about .sign p { margin: 6px 0 0 }
+        .about .sign .role { color: #8a7245 }
 
         .about ul {
             list-style: none;
@@ -2749,6 +2757,7 @@
 #start-price .pc a:hover,#start-price .pc a:focus-visible{background:#b49a69;color:#17283d}
 @media(max-width:900px){#start-price .pcs{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){#start-price .pcs{grid-template-columns:1fr}}
+#start-price .lead{max-width:100%}
 </style>
 <style>
 header .wrap.nav{max-width:1180px}
@@ -2783,8 +2792,10 @@ header .hlogo .lf{
 
 @media(max-width:420px){
     header .hlogo .lf{
-        height:auto;
-        width:min(215px,calc(100vw - 100px))
+        height:60px;
+        width:auto;
+        max-width:calc(100vw - 100px);
+        object-fit:contain
     }
 }
 </style>
@@ -2903,6 +2914,40 @@ header .hlogo .lf{
 <link rel="stylesheet" href="process.css">
 
 <link rel="stylesheet" href="upgrade.css">
+<style>
+/* hero text: ivory */
+.hero h1,.hero h1 *{color:#e8d9b5!important;-webkit-text-fill-color:#e8d9b5}
+
+        #before-after { background: #17283d }
+        #before-after h2 { color: #fff }
+        #before-after .lead { color: #d9d4c7 }
+    
+        h2.wh::after { content: ""; display: block; width: 56px; height: 2px; background: #b49a69; margin-top: 14px }
+        .wnote { margin-top: 22px; font-size: 13px; color: #59636b }
+    
+        #enq h3 { color: #17283d; font-size: 24px }
+        #enq input, #enq select { border-radius: 999px }
+        #enq textarea { border-radius: 8px }
+        #enq .fnote { font-size: 13px; color: #59636b; text-align: center }
+    
+        #contact .contact { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 40px; align-items: stretch }
+        #contact .info { display: flex; flex-direction: column }
+        #contact .info .map { flex: 1; min-height: 240px; margin-top: 22px; border-radius: 14px; overflow: hidden }
+        #contact .info .map iframe { display: block; width: 100%; height: 100%; min-height: 240px; border: 0 }
+        #contact #enq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-content: start }
+        #contact #enq > * { min-width: 0; margin: 0 }
+        #contact #enq > :first-child, #contact #enq > :nth-child(n+6) { grid-column: 1 / -1 }
+        @media (max-width: 800px) {
+            #contact .contact, #contact #enq { grid-template-columns: minmax(0, 1fr) }
+        }
+    
+        #contact .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px }
+        #contact .social a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-width: 76px; padding: 13px 12px 11px; background: #17283d; color: #fff; border: 0; border-radius: 10px; font-size: 12px; font-weight: 600; text-decoration: none; transition: background .25s }
+        #contact .social a:hover, #contact .social a:focus-visible { background: #24405f; color: #fff }
+        #contact .social svg { width: 24px; height: 24px; fill: none; stroke: #c9ae7c; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+    
+        #contact .ckick { color: #8a7245; font-size: 12px; font-weight: 700; letter-spacing: .5px; margin-bottom: 12px }
+    </style>
 </head>
 
 <body>
@@ -2910,13 +2955,13 @@ header .hlogo .lf{
     <div id="bar"></div>
     <header>
         <div class="wrap nav">
-            <a href="#home" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf" src="images/logo1.png" alt="Aesthetic Interior Studio"></a>
+            <a href="#home" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf" src="images/logo.png" alt="Aesthetic Interior Studio"></a>
             <nav>
                 <ul id="links">
                     <li><a href="#services">SERVICES</a></li>
                     <li><a href="#projects">PROJECTS</a></li>
+                    <li><a href="#materials">MATERIALS</a></li>
                     <li><a href="#about">ABOUT</a></li>
-                    <li><a href="#pricing">ESTIMATE</a></li>
                     <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contact">CONTACT</a></li>
                 </ul>
@@ -2937,10 +2982,10 @@ header .hlogo .lf{
             <div class="wrap hero-in">
                 <div>
                     <p class="eyebrow">Aesthetic Interior Studio · Chennai</p>
-                    <h1>Transforming Houses into Beautiful Homes.</h1>
-                    <p class="sub">From thoughtfully designed modular kitchens to complete home interiors, we create personalised spaces that balance aesthetics, functionality and budget.</p>
-                    <div class="cta"><a href="#projects" class="btn">Explore our work ↗</a><button class="btn g"
-                            data-book>Discuss your project</button></div>
+                    <h1>Spaces That Inspire. Homes That Tell Your Story.</h1>
+                    <p class="sub">Personalised interiors. Timeless designs. Beautiful living.</p>
+                    <div class="cta"><a href="#projects" class="btn">Explore Our Projects↗</a><button class="btn g"
+                            data-book>Book a Free Consultation</button></div>
 
                             <div class="hero-category-wrap">
     <div class="hero-divider"></div>
@@ -2959,10 +3004,10 @@ header .hlogo .lf{
 
         <div class="stats lt">
             <div class="wrap">
-                <div class="stat"><b><span data-count="1000">1000</span>+</b><span>Projects completed</span></div>
+                <div class="stat"><b><span data-count="750">750</span>+</b><span>Projects completed</span></div>
                 <div class="stat"><b><span data-count="15">15</span>+</b><span>Years of experience</span></div>
-                <div class="stat"><b><span data-count="28">28</span></b><span>Days, typical 2BHK handover</span></div>
-                <div class="stat"><b><span data-count="15">15</span></b><span>Year warranty on woodwork</span></div>
+                <div class="stat"><b><span data-count="25">25</span></b><span>Days, typical 2BHK handover</span></div>
+                <div class="stat"><b><span data-count="15">15</span></b><span>Years of Quality Assurance</span></div>
             </div>
         </div>
         <div class="mq" aria-hidden="true">
@@ -3065,7 +3110,7 @@ header .hlogo .lf{
         </script>
 <div class="wrap">
 <h2>Our Projects</h2>
-<p class="lead">Tap any space to see photos of our work.</p>
+<p class="lead">Explore our collection of signature interiors</p>
 <div class="pcg">
 <a class="pa" href="gallery.html#hall"><span class="arch"><img src="images/hall-interior.jpeg" alt="Living Spaces" loading="lazy" onerror="pimg(this)"></span><h3>Living Spaces</h3><small>3 photos</small><b>View photos</b></a>
 <a class="pa" href="gallery.html#bedroom"><span class="arch"><img src="images/project-6.jpg" alt="Bedroom Suites" loading="lazy" onerror="pimg(this)"></span><h3>Bedroom Suites</h3><small>3 photos</small><b>View photos</b></a>
@@ -3077,43 +3122,97 @@ header .hlogo .lf{
 </div>
 </section>
 
+<style>
+#materials h2,#materials .lead{text-align:center;margin-left:auto;margin-right:auto;max-width:760px}
+#materials h2::after{margin-left:auto;margin-right:auto}
+#materials .tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px;text-align:left}
+#materials .tc{display:flex;flex-direction:column;background:#fbf9f5;border-radius:16px;overflow:hidden;color:#17283d}
+#materials .ph{aspect-ratio:4/3;background:#e5dfd2;overflow:hidden}
+#materials .ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+#materials .tc:hover .ph img{transform:scale(1.05)}
+#materials .bd{display:flex;flex-direction:column;flex:1;padding:22px;border-top:3px solid #b49a69}
+#materials .bd h3{margin:0 0 8px;color:#17283d;font-size:1.7rem}
+#materials .bd h3 small{font:400 14px Jost,sans-serif;color:#8a7343;margin-left:6px}
+#materials .bd p{margin:0 0 14px;color:#4f5560;font-size:15px;line-height:1.6}
+#materials .pt{list-style:none;margin:0 0 20px;padding:0;font-size:14px}
+#materials .pt li{margin:0 0 6px;padding-left:22px;position:relative;color:#17283d}
+#materials .pt li::before{content:"✓";position:absolute;left:0;color:#b49a69;font-weight:700}
+#materials .bd h4{margin:auto 0 12px;padding-top:16px;border-top:1px solid #e3d9c4;color:#17283d;font-size:14px}
+#materials .br{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+#materials .br li{display:flex;align-items:center;justify-content:center;height:70px;margin:0;padding:10px;background:#fff;border:1px solid #e3d9c4;border-radius:10px;font-weight:700}
+#materials .br img{max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:900px){#materials .tg{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}}
+@media(prefers-reduced-motion:reduce){#materials .ph img{transition:none}}
+#materials .ph{position:relative}
+#materials .ph span{position:absolute;left:16px;bottom:14px;padding:6px 16px;background:#17283d;border:1px solid #b49a69;border-radius:99px;color:#fff;font-size:13px}
+#materials .tc{border:1px solid #b49a6955;transition:transform .35s,box-shadow .35s,border-color .35s}
+#materials .tc:hover{transform:translateY(-8px);border-color:#b49a69;box-shadow:0 22px 44px #00000055}
+#materials .br li{transition:border-color .3s}
+#materials .br li:hover{border-color:#b49a69}
+@media(prefers-reduced-motion:reduce){#materials .tc{transition:none}}
+#materials .tg{grid-template-columns:1fr;max-width:1100px;margin-left:auto;margin-right:auto;gap:32px}
+#materials .tc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#materials .ph{aspect-ratio:auto;min-height:440px}
+#materials .ph img{position:absolute;inset:0}
+#materials .bd{padding:36px;border-top:0;border-left:3px solid #b49a69}
+#materials .bd h3{font-size:2.2rem}
+#materials .br{grid-template-columns:repeat(4,minmax(0,1fr))}
+#materials .tc:nth-child(even) .ph{order:2}
+#materials .tc:nth-child(even) .bd{border-left:0;border-right:3px solid #b49a69}
+#materials .tc:hover{transform:translateY(-4px)}
+@media(max-width:900px){#materials .tg{max-width:480px}#materials .tc{grid-template-columns:1fr}#materials .ph{min-height:0;aspect-ratio:4/3}#materials .tc:nth-child(even) .ph{order:0}#materials .bd,#materials .tc:nth-child(even) .bd{padding:22px;border:0;border-top:3px solid #b49a69}#materials .br{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 <section id="materials">
             <div class="wrap">
                 <h2>Materials that define quality</h2>
-                <p class="lead">Trusted brands. Lasting interiors.</p>
-                <div class="mgrid">
-                    <article class="mc">
-                        <div class="mi"><span>images/materials/plywood.jpg</span><img src="images/plywood.jpg" alt="Plywood and core materials" loading="lazy" onerror="this.remove()"></div>
-                        <div class="mb">
-                            <h3>Plywood and core materials</h3>
-                            <ul><li>Sharon</li><li>CenturyPly</li><li>Greenply</li><li>Royale Touche</li></ul>
-                        </div>
-                    </article>
-                    <article class="mc">
-                        <div class="mi"><span>images/materials/laminates.jpg</span><img src="images/laminates.jpg" alt="Laminates and finishes" loading="lazy" onerror="this.remove()"></div>
-                        <div class="mb">
-                            <h3>Laminates and finishes</h3>
-                            <ul><li>Merino</li><li>Virgo</li><li>Greenlam</li><li>Century Laminates</li></ul>
-                        </div>
-                    </article>
-                    <article class="mc">
-                        <div class="mi"><span>images/materials/hardware.jpg</span><img src="images/hardware.jpg" alt="Hardware and accessories" loading="lazy" onerror="this.remove()"></div>
-                        <div class="mb">
-                            <h3>Hardware and accessories</h3>
-                            <ul><li>Ebco</li><li>Häfele</li></ul>
-                        </div>
-                    </article>
-                </div>
-                <ul class="mspec">
-                    <li>BWP plywood for kitchens, BWR plywood for wardrobes</li>
-                    <li>18 mm HDHMR shutters with 0.8 mm laminate</li>
-                    <li>Anti-termite treatment on all plywood</li>
-                    <li>Branded soft-close hinges and fittings</li>
-                    <li>3D design once your quote is approved</li>
-                    <li>15 year warranty and 3 year service support</li>
-                </ul>
-                <p class="note">Brands are used as per availability and your selection. Service support covers
-                    workmanship defects.</p>
+<p class="lead">We carefully select reputed material brands to ensure quality, durability and refined finishes in every project.</p>
+<div class="tg">
+<article class="tc">
+<div class="ph"><img src="images/plywood.jpg" alt="Plywood" loading="lazy" onerror="this.remove()"><span>Strength</span></div>
+<div class="bd">
+<h3>Plywood</h3>
+<p>Strong layered boards that hold screws firmly and keep their shape.</p>
+<ul class="pt"><li>BWP grade for kitchens</li><li>BWR grade for wardrobes</li><li>Anti-termite treated</li></ul>
+<h4>Our trusted brands</h4>
+<ul class="br">
+<li><img src="images/brands/sharon.png" alt="Sharon" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/duro.jpg" alt="Duro" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/greenply.jpeg" alt="Greenply" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/centuryply.jpeg" alt="CenturyPly" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+</ul>
+</div>
+</article>
+<article class="tc">
+<div class="ph"><img src="images/hardware.jpg" alt="Hardware" loading="lazy" onerror="this.remove()"><span>Performance</span></div>
+<div class="bd">
+<h3>Hardware</h3>
+<p>Metal hinges, channels and fittings that keep doors and drawers moving smoothly.</p>
+<ul class="pt"><li>Soft-close hinges</li><li>Drawer channels</li><li>Kitchen and wardrobe fittings</li></ul>
+<h4>Our trusted brands</h4>
+<ul class="br">
+<li><img src="images/brands/ebco.png" alt="Ebco" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/hafele.png" alt="Häfele" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/hettich.jpeg" alt="Hettich" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/blum.jpeg" alt="Blum" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+</ul>
+</div>
+</article>
+<article class="tc">
+<div class="ph"><img src="images/laminates.jpg" alt="Laminates" loading="lazy" onerror="this.remove()"><span>Finishes</span></div>
+<div class="bd">
+<h3>Laminates</h3>
+<p>A thin, hard surface layer that gives colour and texture and wipes clean easily.</p>
+<ul class="pt"><li>0.8 mm laminate</li><li>Used on 18 mm HDHMR shutters</li><li>Matte, gloss and textured looks</li></ul>
+<h4>Our trusted brands</h4>
+<ul class="br">
+<li><img src="images/brands/merino.svg" alt="Merino" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/virgo.jpeg" alt="Virgo" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/greenlam.png" alt="Greenlam" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+<li><img src="images/brands/royale-touche.jpeg" alt="Royale Touche" loading="lazy" onerror="this.replaceWith(this.alt)"></li>
+</ul>
+</div>
+</article>
+</div>
             </div>
         </section>
 
@@ -3121,23 +3220,30 @@ header .hlogo .lf{
 
         <section id="about" class="alt">
             <div class="wrap about">
-                <div class="ph"><img src="images/about1.jpg" alt="Our design team at work" loading="lazy"
+                <div class="ph"><img src="images/about.jpg" alt="Our design team at work" loading="lazy"
                         onerror="this.remove()"></div>
                 <div>
-                    <h2>Good design is felt in the everyday</h2>
-                    <p class="lead">We have delivered over a thousand interiors, and we still visit every site
-                        ourselves. What you approve in the design is what you get at handover.</p>
-                    <ul>
-                        <li><b>Transparent pricing.</b> A written quote with materials and brands listed.</li>
-                        <li><b>Quality materials.</b> Plywood from Sharon and CenturyPly, Merino laminates, Ebco
-                            hardware and more. <a href="#materials">See our materials</a></li>
-                        <li><b>On-time handover.</b> Clear timeline shared before work starts.</li>
-                    </ul>
+                    <p class="kicker">OUR STORY | AESTHETIC INTERIOR STUDIO</p>
+                    <h2>Our Passion. Your Dream Home.</h2>
+                    <p>Aesthetic Interior Studio is a Chennai-based interior design and turnkey solutions company, led by
+                        Karthick Kumar. With 15 years of experience, we specialise in creating beautiful, functional and
+                        personalised interiors for residential and commercial spaces.</p>
+                    <p>We believe every space has a story, and great design begins with understanding yours. From the
+                        first consultation to the final handover, we bring your vision to life with creativity, quality
+                        and care.</p>
+                    <p>Our commitment is simple — timeless designs, quality craftsmanship, transparent pricing and
+                        exceptional customer service.</p>
+                    <blockquote>“We don't just design interiors. We create spaces you'll love to live in.”</blockquote>
+                    <div class="sign">
+                        <h3>Karthick Kumar</h3>
+                        <p class="role">Founder | Aesthetic Interior Studio</p>
+                        <p>Chennai, Tamil Nadu</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-                <section>
+                <section id="before-after">
             <div class="wrap ba">
                 <div>
                     <h2>Before and after</h2>
@@ -3163,28 +3269,31 @@ header .hlogo .lf{
                                 <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
                             </svg></span><img src="images/why.jpg" alt="Our designers and carpenters reviewing a plan"
                             loading="lazy" onerror="this.remove()"></div>
-                    <div class="wbadge"><b>15</b><span>year warranty</span></div>
+                    <div class="wbadge"><b>15</b><span>Year Warranty*</span></div>
                 </div>
                 <div>
-                    <h2>Why homeowners choose us</h2>
-                    <p class="lead">Four promises we keep on every project, big or small.</p>
+                    <h2 class="wh">Why Clients Choose AIS</h2>
+                    <p class="lead">More than beautiful interiors — quality, trust and peace of mind.</p>
                     <div class="wf">
                         <div class="f"><i><svg viewBox="0 0 24 24">
                                     <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z" />
                                     <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" />
                                 </svg></i>
                             <div>
-                                <h3>3D designs first</h3>
-                                <p>See your home in 3D before any work begins.</p>
+                                <h3>Free 3D Designs</h3>
+                                <p>Visualise your dream interiors before execution begins.</p>
                             </div>
                         </div>
-                        <div class="f"><i><svg viewBox="0 0 24 24">
-                                    <path
-                                        d="M14.5 5.5a4 4 0 0 0-5 5L3 17l4 4 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z" />
-                                </svg></i>
+                        <div class="f"><i><svg viewBox="0 0 24 24"><path d="M3 21V9l6 4V9l6 4V4h6v17z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg></i>
                             <div>
-                                <h3>Own workshop</h3>
-                                <p>Woodwork made in a workshop, installed on site.</p>
+                                <h3>Own Manufacturing</h3>
+                                <p>Precision-crafted woodwork with controlled quality.</p>
+                            </div>
+                        </div>
+                        <div class="f"><i><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21z"/><path d="M9 8h6M9 12h6"/></svg></i>
+                            <div>
+                                <h3>Transparent Pricing</h3>
+                                <p>Detailed quotations with clear material specifications.</p>
                             </div>
                         </div>
                         <div class="f"><i><svg viewBox="0 0 24 24">
@@ -3192,9 +3301,14 @@ header .hlogo .lf{
                                     <path d="M8.5 12l2.5 2.5 4.5-5" />
                                 </svg></i>
                             <div>
-                                <h3>15 year warranty</h3>
-                                <p>Written warranty on woodwork, with 3 year service support for workmanship defects.
-                                </p>
+                                <h3>15-Year Warranty*</h3>
+                                <p>Long-term assurance on eligible woodwork.</p>
+                            </div>
+                        </div>
+                        <div class="f"><i><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></i>
+                            <div>
+                                <h3>Timely Handover</h3>
+                                <p>Planned execution with clear project timelines.</p>
                             </div>
                         </div>
                         <div class="f"><i><svg viewBox="0 0 24 24">
@@ -3204,11 +3318,12 @@ header .hlogo .lf{
                                     <path d="M19 19c0 2-2 2.5-5 2.5" />
                                 </svg></i>
                             <div>
-                                <h3>After-sales care</h3>
-                                <p>Support is one call away after handover.</p>
+                                <h3>After-Sales Support</h3>
+                                <p>Dedicated service even after project completion.</p>
                             </div>
                         </div>
                     </div>
+                    <p class="wnote">*Warranty subject to applicable terms and conditions.</p>
                 </div>
             </div>
         </section>
@@ -3218,7 +3333,7 @@ header .hlogo .lf{
         <section id="start-price">
             <div class="wrap">
                 <h2>Starting prices</h2>
-                <p class="lead">Final quotations depend on measurements, materials and scope.</p>
+                <p class="lead">Your dream space deserves a personalised approach. Our team works closely with you to understand your requirements and create a design solution that fits your expectations.</p>
                 <div class="pcs">
                     <article class="pc">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18v10H3zM3 3h18v5H3zM12 11v10M9 15v2M15 15v2"/></svg>
@@ -3320,31 +3435,7 @@ header .hlogo .lf{
 </section>
 
 
-        <section id="pricing">
-            <div class="wrap est">
-                <div>
-                    <h2>Estimate your budget</h2>
-                    <p class="lead">Pick your home size and finish level for a rough range. The final quote follows a
-                        site visit.</p>
-                </div>
-                <div class="box">
-                    <div><label for="eb">Home size</label><select id="eb">
-                            <option value="1">1 BHK</option>
-                            <option value="2" selected>2 BHK</option>
-                            <option value="3">3 BHK</option>
-                            <option value="4">4 BHK / Villa</option>
-                        </select></div>
-                    <div><label for="et">Finish level</label><select id="et">
-                            <option value="1">Essential</option>
-                            <option value="1.4" selected>Premium</option>
-                            <option value="1.9">Luxury</option>
-                        </select></div>
-                    <div class="res" id="res" aria-live="polite"></div><small>Approximate range for full home
-                        interiors.</small>
-                    <button class="btn" id="eq">Get an exact quote on WhatsApp</button>
-                </div>
-            </div>
-        </section>
+        
 
         <section id="reviews" class="alt">
             <div class="wrap">
@@ -3374,27 +3465,17 @@ header .hlogo .lf{
 
         <section id="faq">
             <div class="wrap">
-                <h2>Before we begin</h2>
-                <details>
-                    <summary>How long does a 2BHK take?</summary>
-                    <p>Typically 45 days. We share a written timeline before work starts.</p>
-                </details>
-                <details>
-                    <summary>Is the site visit free?</summary>
-                    <p>Yes. Site visit and measurements are free within Chennai.</p>
-                </details>
-                <details>
-                    <summary>Which brands of materials do you use?</summary>
-                    <p>Plywood, hardware and laminates are listed by brand in your written quote.</p>
-                </details>
-                <details>
-                    <summary>Do you give a warranty?</summary>
-                    <p>Yes, 15 years on woodwork, plus 3 year service support for workmanship defects.</p>
-                </details>
-                <details>
-                    <summary>Can I order just a kitchen or wardrobe?</summary>
-                    <p>Yes. You do not need a full home order, single rooms are welcome.</p>
-                </details>
+                <h2>Getting Started with AIS</h2>
+                <p class="lead">Everything you need to know before starting your interior design journey with us.</p>
+                <details><summary>How much does a complete home interior cost?</summary><p>The cost depends on your home size, design preferences, material selection and project requirements. We provide a detailed, customised quotation based on your needs and budget.</p></details>
+                <details><summary>How long does it take to complete a home interior?</summary><p>The timeline depends on the project size, design complexity and scope of work. We share an estimated project schedule before execution begins.</p></details>
+                <details><summary>Do you provide 3D interior designs?</summary><p>Yes, we offer free 3D designs so you can visualise your interiors before execution begins.</p></details>
+                <details><summary>Which brands of materials do you use?</summary><p>We work with trusted brands such as CenturyPly, Sharon, Merino and Ebco. Material selections are customised according to your requirements and budget.</p></details>
+                <details><summary>Do you provide a warranty?</summary><p>We offer up to 15 years of warranty on eligible woodwork, subject to applicable warranty terms and conditions.</p></details>
+                <details><summary>Can I order just a modular kitchen or wardrobe?</summary><p>Yes, we undertake individual interior requirements as well as complete residential and commercial interior projects.</p></details>
+                <details><summary>Do you provide complete turnkey interior solutions?</summary><p>Yes, we provide end-to-end interior solutions, from design and material selection to manufacturing, installation and final handover.</p></details>
+                <details><summary>Do you provide after-sales support?</summary><p>Yes, we provide after-sales assistance in accordance with our service and warranty policy.</p></details>
+                <details><summary>Which locations do you serve?</summary><p>We are based in Chennai and provide residential and commercial interior services across Tamil Nadu and Bangalore.</p></details>
             </div>
         </section>
 
@@ -3402,39 +3483,39 @@ header .hlogo .lf{
             <div class="wrap">
                 <div class="contact">
                     <div class="info">
-                        <h2>Tell us what you're imagining</h2>
-                        <p class="lead">Share a few details and we will call you back within one working day.</p>
+                        <p class="ckick">LET'S CONNECT | AESTHETIC INTERIOR STUDIO</p>
+                        <h2 class="wh">Let's Talk About Your Dream Space.</h2>
+                        <p class="lead">Share your requirements, and our team will get in touch within one working day.</p>
                         <p><b>Phone:</b> <a href="tel:+917305395444">+91 73053 95444</a></p>
                         <p><b>WhatsApp:</b> <a
                                 href="https://wa.me/917305395444?text=%F0%9F%91%8B%20Hi%20Aesthetic%20Interior%20Studio%21%20I%27d%20like%20to%20know%20more%20about%20your%20interior%20design%20services%20%F0%9F%8F%A1%E2%9C%A8"
                                 target="_blank" rel="noopener">+91 73053 95444</a></p>
                         <p><b>Studio:</b> <span>West Balaji Nagar, 3rd Main Road, Ambattur, Chennai 600053</span></p>
                         <div class="social"><a href="https://www.instagram.com/aesthetic_interiorstudio" target="_blank"
-                                rel="noopener">Instagram</a><a href="https://www.youtube.com/@AestheticinteriorStudio"
-                                target="_blank" rel="noopener">YouTube</a><a
+                                rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg><span>Instagram</span></a><a href="https://www.youtube.com/@AestheticinteriorStudio"
+                                target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg><span>YouTube</span></a><a
                                 href="https://www.facebook.com/aesthetic.interior.studio" target="_blank"
-                                rel="noopener">Facebook</a><a
+                                rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7.5c0-.6.4-1 1-1h2z"/></svg><span>Facebook</span></a><a
                                 href="https://www.google.com/maps/search/?api=1&query=West+Balaji+Nagar+3rd+Main+Road+Ambattur+Chennai+600053"
-                                target="_blank" rel="noopener">Get directions</a></div>
-                    </div>
-                    <form id="enq">
-                        <div><label for="n">Your name</label><input id="n" required></div>
-                        <div><label for="p">Phone number</label><input id="p" type="tel" inputmode="tel" required></div>
-                        <div><label for="s">What do you need?</label><select id="s">
-                                <option>Modular kitchen</option>
-                                <option>Wardrobe</option>
-                                <option>TV unit</option>
-                                <option>Full home interiors</option>
-                                <option>Renovation</option>
-                            </select></div>
-                        <div><label for="m">Tell us about your space</label><textarea id="m"></textarea></div>
-                        <button class="btn" type="submit">Send on WhatsApp</button>
-                    </form>
-                </div>
-                <div class="map"><iframe title="Aesthetic Interior Studio location map" loading="lazy"
+                                target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11.5a7 7 0 0 1 14 0C19 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Get Directions</span></a></div>
+                        <div class="map"><iframe title="Aesthetic Interior Studio location map" loading="lazy"
                         referrerpolicy="no-referrer-when-downgrade"
                         src="https://maps.google.com/maps?q=West+Balaji+Nagar+3rd+Main+Road+Ambattur+Chennai+600053&amp;output=embed"></iframe>
                 </div>
+                    </div>
+                    <form id="enq">
+                        <div><h3>Book Your Free Consultation</h3><p>Tell us a little about your dream project.</p></div>
+                        <div><label for="n">Full Name *</label><input id="n" placeholder="Enter your name" autocomplete="name" required></div>
+                        <div><label for="p">Mobile Number *</label><input id="p" type="tel" inputmode="tel" placeholder="Enter your mobile number" autocomplete="tel" required></div>
+                        <div><label for="loc">Project Location *</label><input id="loc" placeholder="Area / City" required></div>
+                        <div><label for="s">Interior Requirement *</label><select id="s" required><option value="" selected disabled>Select your requirement</option><option>Modular kitchen</option><option>Wardrobe</option><option>TV unit</option><option>Full home interiors</option><option>Renovation</option><option>Commercial interiors</option></select></div>
+                        <div><label for="bud">Estimated Budget (Optional)</label><select id="bud"><option value="" selected disabled>Select your budget</option><option>Below ₹3 lakh</option><option>₹3 – 5 lakh</option><option>₹5 – 10 lakh</option><option>Above ₹10 lakh</option></select></div>
+                        <div><label for="m">Tell Us About Your Project (Optional)</label><textarea id="m" placeholder="Share your ideas and requirements..."></textarea></div>
+                        <button class="btn" type="submit">Book Free Consultation via WhatsApp</button>
+                        <p class="fnote">🔒 Your details will be used to respond to your enquiry.</p>
+                    </form>
+                </div>
+                
             </div>
         </section>
     </main>
@@ -3506,12 +3587,7 @@ header .hlogo .lf{
                 
                 /* before-after */
                 function ba(v) { $('af').style.clipPath = 'inset(0 0 0 ' + v + '%)'; $('ln').style.left = v + '%' } var baU = 0; $('rg').oninput = function () { baU = 1; ba(this.value) }; function sweep() { var t = null; (function f(ts) { if (baU) return; t = t || ts; var k = Math.min((ts - t) / 2800, 1), v = 50 + 36 * Math.sin(k * 6.2832) * (1 - k * .4); $('rg').value = v; ba(v); if (k < 1) requestAnimationFrame(f) })(performance.now()) }
-                /* estimator: lakhs per BHK at Essential level. CONFIRM WITH CLIENT */
-                var BASE = { 1: 3, 2: 5, 3: 7.5, 4: 11 };
-                function est() { var v = BASE[$('eb').value] * $('et').value, lo = Math.round(v * .9 * 2) / 2, hi = Math.round(v * 1.1 * 2) / 2; $('res').textContent = '₹' + lo + ' – ₹' + hi + ' lakh' }
-                $('eb').onchange = $('et').onchange = est;
-                $('eq').onclick = function () { wa(['💰 *Budget Estimate Request* 💰', '━━━━━━━━━━━━━━', '🏠 *Home size:* ' + $('eb').selectedOptions[0].text, '💎 *Finish level:* ' + $('et').selectedOptions[0].text, '📊 *Approx. range:* ' + $('res').textContent, '━━━━━━━━━━━━━━', '✅ Please share an *exact quote* for my home.', '🙏 Thank you!', '', '🌐 _Sent from Aesthetic Interior Studio website_'].join('\n')) };
-                $('enq').onsubmit = function (e) { e.preventDefault(); wa(['🏡 *New Enquiry* ✨', '━━━━━━━━━━━━━━', '👤 *Name:* ' + $('n').value, '📞 *Phone:* ' + $('p').value, emo($('s').value) + ' *Need:* ' + $('s').value].concat($('m').value.trim() ? ['📝 *Details:* ' + $('m').value.trim()] : [], ['━━━━━━━━━━━━━━', '🙏 Please get in touch with me. Thank you!', '', '🌐 _Sent from Aesthetic Interior Studio website_']).join('\n')) };
+                $('enq').onsubmit = function (e) { e.preventDefault(); wa(['🏡 *New Enquiry* ✨', '━━━━━━━━━━━━━━', '👤 *Name:* ' + $('n').value, '📞 *Phone:* ' + $('p').value, '📍 *Location:* ' + $('loc').value, emo($('s').value) + ' *Need:* ' + $('s').value].concat($('bud').value ? ['💰 *Budget:* ' + $('bud').value] : [], $('m').value.trim() ? ['📝 *Details:* ' + $('m').value.trim()] : [], ['━━━━━━━━━━━━━━', '🙏 Please get in touch with me. Thank you!', '', '🌐 _Sent from Aesthetic Interior Studio website_']).join('\n')) };
                 document.querySelectorAll('#links a').forEach(function (a) { a.onclick = function () { $('links').classList.remove('open') } });
                 /* scroll, loader, reveal, counters */
                 var HP = H.firstElementChild, t0 = Date.now(), go = false;
@@ -3533,8 +3609,7 @@ header .hlogo .lf{
                 $('bf').onsubmit = function (e) { e.preventDefault(); BK.close(); wa(['✨ *NEW APPOINTMENT REQUEST* ✨', '', '👋 *Hello!* I would like to book a *free site visit*.', '━━━━━━━━━━━━━━', '👤 *Name:* ' + $('bn').value, '📞 *Phone:* ' + $('bp').value, emo($('bs').value) + ' *Service:* ' + $('bs').value, '📅 *Date:* ' + fd($('bd').value), '⏰ *Time:* ' + $('bt').value, '━━━━━━━━━━━━━━', '✅ Please confirm my slot. 🙏', '', '🌐 _Sent from Aesthetic Interior Studio website_'].join('\n')) };
                 var A = $('ai'), B = $('bi'); if (A && B) { var chk = function () { if (!(A.naturalWidth && B.naturalWidth) || A.dataset.s) return; try { var c = document.createElement('canvas'), x, p, q, d = 0, i; c.width = c.height = 12; x = c.getContext('2d'); x.drawImage(A, 0, 0, 12, 12); p = x.getImageData(0, 0, 12, 12).data; x.drawImage(B, 0, 0, 12, 12); q = x.getImageData(0, 0, 12, 12).data; for (i = 0; i < p.length; i++)d += Math.abs(p[i] - q[i]); if (d / p.length < 8) { A.dataset.s = 1; A.src = 'images/hero.jpg' } } catch (e) { } }; A.onload = B.onload = chk; chk() }
                 $('top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }) };
-                est();
-            })();
+                })();
     </script>
 
 <script id="ais-mobile-menu-lightbox-fix">
