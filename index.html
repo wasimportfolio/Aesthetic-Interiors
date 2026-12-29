@@ -2380,6 +2380,142 @@
                 background: linear-gradient(0deg, rgba(13, 28, 44, .94), rgba(13, 28, 44, .45))
             }
         }
+    
+        /* AIS premium opening intro */
+        #ais-intro {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 50% 45%, rgba(180,154,105,.13), transparent 38%),
+                #17283D;
+            color: #fbf9f5;
+            opacity: 1;
+            visibility: visible;
+            transition: opacity .75s ease, visibility .75s ease;
+        }
+        #ais-intro.is-leaving {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        #ais-intro .intro-inner {
+            width: min(90vw, 620px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transform: translateY(12px);
+            animation: aisIntroRise .9s cubic-bezier(.2,.7,.2,1) .12s both;
+        }
+        #ais-intro .intro-logo-wrap {
+            display: grid;
+            place-items: center;
+            padding: 9px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(242,231,207,.16) 0%, rgba(208,180,126,.07) 48%, transparent 73%);
+        }
+        #ais-intro .intro-logo {
+            width: clamp(140px, 20vw, 205px);
+            height: clamp(140px, 20vw, 205px);
+            object-fit: contain;
+            opacity: 0;
+            filter: drop-shadow(0 3px 12px rgba(208,180,126,.20));
+            animation: aisLogoReveal 1.05s ease .25s forwards;
+        }
+        #ais-intro .intro-brand {
+            margin-top: 17px;
+            color: #d0b47e;
+            font: 500 clamp(13px, 1.7vw, 17px)/1.2 'Jost', sans-serif;
+            letter-spacing: .34em;
+            text-transform: uppercase;
+            opacity: 0;
+            animation: aisTextReveal .8s ease .85s forwards;
+        }
+        #ais-intro .intro-subbrand {
+            margin-top: 8px;
+            color: rgba(251,249,245,.8);
+            font: 400 clamp(10px, 1.25vw, 12px)/1.3 'Jost', sans-serif;
+            letter-spacing: .32em;
+            text-transform: uppercase;
+            opacity: 0;
+            animation: aisTextReveal .8s ease 1.05s forwards;
+        }
+        #ais-intro .intro-rule {
+            width: 0;
+            height: 1px;
+            margin: 27px 0 21px;
+            background: linear-gradient(90deg, transparent, #c8aa70, transparent);
+            animation: aisRuleGrow .9s ease 1.35s forwards;
+        }
+        #ais-intro .intro-tagline {
+            color: #fbf9f5;
+            font: 400 clamp(25px, 4.3vw, 43px)/1.12 'Cormorant Garamond', serif;
+            letter-spacing: .015em;
+            opacity: 0;
+            animation: aisTextReveal .9s ease 1.55s forwards;
+        }
+        #ais-intro .intro-location {
+            margin-top: 17px;
+            color: rgba(251,249,245,.58);
+            font: 500 10px/1.4 'Jost', sans-serif;
+            letter-spacing: .28em;
+            text-transform: uppercase;
+            opacity: 0;
+            animation: aisTextReveal .8s ease 1.9s forwards;
+        }
+        #ais-intro .intro-skip {
+            position: absolute;
+            right: max(24px, env(safe-area-inset-right));
+            bottom: max(24px, env(safe-area-inset-bottom));
+            padding: 10px 17px;
+            border: 1px solid rgba(208,180,126,.5);
+            border-radius: 30px;
+            background: transparent;
+            color: #fbf9f5;
+            font: 500 11px 'Jost', sans-serif;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background .25s, color .25s, border-color .25s;
+        }
+        #ais-intro .intro-skip:hover {
+            background: #d0b47e;
+            border-color: #d0b47e;
+            color: #17283d;
+        }
+        @keyframes aisIntroRise {
+            to { transform: translateY(0); }
+        }
+        @keyframes aisLogoReveal {
+            0% { opacity: 0; transform: scale(.82); }
+            70% { opacity: 1; transform: scale(1.035); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        @keyframes aisTextReveal {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes aisRuleGrow {
+            to { width: min(230px, 48vw); }
+        }
+        body.ais-intro-active { overflow: hidden; }
+        @media (max-width: 600px) {
+            #ais-intro .intro-logo { width: 155px; height: 155px; }
+            #ais-intro .intro-rule { margin: 23px 0 18px; }
+            #ais-intro .intro-skip { right: 18px; bottom: 18px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #ais-intro, #ais-intro * { animation: none !important; transition: none !important; }
+            #ais-intro .intro-inner, #ais-intro .intro-logo,
+            #ais-intro .intro-brand, #ais-intro .intro-subbrand,
+            #ais-intro .intro-tagline, #ais-intro .intro-location { opacity: 1; transform: none; }
+            #ais-intro .intro-rule { width: 180px; }
+        }
+
     </style>
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;600&display=swap"
@@ -2951,6 +3087,17 @@ header .hlogo .lf{
 </head>
 
 <body>
+
+    <div id="ais-intro" aria-label="Aesthetic Interior Studio introduction" role="dialog" aria-modal="true">
+        <div class="intro-inner">
+            <div class="intro-logo-wrap"><img class="intro-logo" src="images/logo-intro.png" alt="Aesthetic Interior Studio logo"></div>
+            <div class="intro-rule"></div>
+            <div class="intro-tagline">Spaces That Inspire.<br>Homes That Tell Your Story.</div>
+            <div class="intro-location">Chennai · Tamil Nadu</div>
+        </div>
+        <button class="intro-skip" type="button" aria-label="Skip introduction">Skip Intro&nbsp; ↗</button>
+    </div>
+
     <script>document.documentElement.classList.add('js')</script>
     <div id="bar"></div>
     <header>
@@ -3654,6 +3801,45 @@ header .hlogo .lf{
       }
     },{passive:true});
   }
+})();
+</script>
+
+
+<script id="ais-premium-intro">
+(function () {
+    var intro = document.getElementById('ais-intro');
+    if (!intro) return;
+
+    var skip = intro.querySelector('.intro-skip');
+    var reducedMotion = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var alreadyShown = false;
+
+    try {
+        alreadyShown = sessionStorage.getItem('aisIntroSeen') === '1';
+    } catch (e) {}
+
+    function closeIntro() {
+        if (!intro || intro.classList.contains('is-leaving')) return;
+        intro.classList.add('is-leaving');
+        document.body.classList.remove('ais-intro-active');
+        try { sessionStorage.setItem('aisIntroSeen', '1'); } catch (e) {}
+        window.setTimeout(function () {
+            if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+        }, 850);
+    }
+
+    if (alreadyShown || reducedMotion) {
+        intro.parentNode.removeChild(intro);
+        return;
+    }
+
+    document.body.classList.add('ais-intro-active');
+    if (skip) skip.addEventListener('click', closeIntro);
+    window.setTimeout(closeIntro, 3000);
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeIntro();
+    }, { once: true });
 })();
 </script>
 
