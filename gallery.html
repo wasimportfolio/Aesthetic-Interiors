@@ -317,14 +317,13 @@
 
 
         #g {
-            display: block;
-            columns: 3 300px;
-            column-gap: 28px
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 40px 28px
         }
 
         #g figure {
-            break-inside: avoid;
-            margin: 0 0 40px
+            margin: 0
         }
 
         #g figcaption {
@@ -352,14 +351,14 @@
         #g button {
             display: block;
             width: 100%;
-            aspect-ratio: auto;
+            aspect-ratio: 3/4;
             background: none;
             overflow: hidden;
             box-shadow: 0 16px 36px rgba(23, 40, 61, .16)
         }
 
         #g img {
-            height: auto;
+            height: 100%;
             transition: transform .7s
         }
 
@@ -369,12 +368,8 @@
 
         @media(max-width:600px) {
             #g {
-                columns: 2;
-                column-gap: 12px
-            }
-
-            #g figure {
-                margin-bottom: 24px
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 24px 12px
             }
 
             #g figcaption b {
@@ -444,10 +439,9 @@
         <nav id="n">
     <a href="#">All</a>
     <a href="#hall">Living Spaces</a>
-    <a href="#bedroom">Bedroom Suites</a>
     <a href="#wardrobe">Wardrobes &amp; Storage</a>
     <a href="#kitchen">Modular Kitchens</a>
-    <a href="#washbasin">Wash Areas</a>
+    <a href="#washbasin">Washroom Interiors</a>
 </nav>
 <p class="info">2 BHK &amp; 3 BHK home interiors across Chennai</p>
 <div id="g">
@@ -460,13 +454,6 @@
     <figure data-cat="hall"><figcaption><b>Mogappair</b><span>2 BHK</span></figcaption>
         <button type="button"><img src="images/projects/hall2.jpg" alt="Living Spaces, 2 BHK in Mogappair" loading="lazy"></button></figure>
 
-    <!-- BEDROOM -->
-    <figure data-cat="bedroom"><figcaption><b>Korattur</b><span>3 BHK</span></figcaption>
-        <button type="button"><img src="images/projects/room1.jpg" alt="Bedroom Suites, 3 BHK in Korattur" loading="lazy"></button></figure>
-    <figure data-cat="bedroom"><figcaption><b>Padi</b><span>2 BHK</span></figcaption>
-        <button type="button"><img src="images/projects/room2.jpg" alt="Bedroom Suites, 2 BHK in Padi" loading="lazy"></button></figure>
-    <figure data-cat="bedroom"><figcaption><b>Avadi</b><span>3 BHK</span></figcaption>
-        <button type="button"><img src="images/projects/room3.jpg" alt="Bedroom Suites, 3 BHK in Avadi" loading="lazy"></button></figure>
 
     <!-- WARDROBE -->
     <figure data-cat="wardrobe"><figcaption><b>Porur</b><span>2 BHK</span></figcaption>
@@ -496,7 +483,7 @@
 
     <!-- WASH AREA -->
     <figure data-cat="washbasin"><figcaption><b>Perambur</b><span>3 BHK</span></figcaption>
-        <button type="button"><img src="images/projects/wash.jpg" alt="Wash Areas, 3 BHK in Perambur" loading="lazy"></button></figure>
+        <button type="button"><img src="images/projects/wash.jpg" alt="Washroom Interiors, 3 BHK in Perambur" loading="lazy"></button></figure>
 </div>
     </main>
     <footer>&copy; 2026 Aesthetic Interior Studio, Ambattur, Chennai. Website by MW Craft.</footer>
