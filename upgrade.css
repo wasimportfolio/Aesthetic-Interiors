@@ -17,3 +17,35 @@ html.lenis{scroll-behavior:auto;height:auto}
 .lenis.lenis-stopped{overflow:hidden}
 
 #faq .lead{grid-column:2;margin:0 0 20px;color:#d9d4c7}
+
+/* Glass header */
+header{
+  background:rgba(245,241,233,.6);                 /* .6 = 60% color, 40% see-through */
+  backdrop-filter:blur(16px) saturate(160%);       /* pinnaadi irukuratha blur pannum */
+  -webkit-backdrop-filter:blur(16px) saturate(160%); /* Safari / iPhone */
+  border-bottom:1px solid rgba(180,154,105,.55);   /* gold edge */
+  box-shadow:0 8px 24px rgba(23,40,61,.12);        /* konjam lift aana feel */
+}
+header nav a:hover{color:#8a6d3b}
+
+/* Hero image clear-ah theriya */
+#home .hero .ph::before{
+  background:linear-gradient(90deg,
+    rgba(15,28,46,.94) 0%,
+    rgba(15,28,46,.8) 32%,
+    rgba(15,28,46,.42) 55%,
+    rgba(15,28,46,.22) 75%,    /* right side-layum lite-ah dark */
+    rgba(15,28,46,.18) 100%);
+}
+#home .hero::after{display:none}   /* mela irukura gold glow-ah eduthurum */
+#home .hero .ph img{filter:brightness(1.1) contrast(1.05)}
+
+/* Mobile: text full width, so keezha irundhu dark */
+@media(max-width:900px){
+  #home .hero .ph::before{
+    background:linear-gradient(0deg,
+      rgba(15,28,46,.92) 0%,
+      rgba(15,28,46,.7) 55%,
+      rgba(15,28,46,.35) 100%);
+  }
+}
