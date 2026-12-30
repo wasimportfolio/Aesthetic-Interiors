@@ -260,8 +260,10 @@
 
         @media(max-width:420px) {
             .hlogo .lf {
-                height: auto;
-                width: min(215px, calc(100vw - 100px))
+                height: 60px;
+                width: auto;
+                max-width: calc(100vw - 100px);
+                object-fit: contain
             }
         }
 
@@ -417,7 +419,7 @@
     <header>
         <div class="wrap nav">
             <a href="index.html" class="brand hlogo" aria-label="Aesthetic Interior Studio home"><img class="lf"
-                    src="images/logo1.png" alt="Aesthetic Interior Studio"></a>
+                    src="images/logo.png" alt="Aesthetic Interior Studio"></a>
             <nav>
                 <ul id="links">
                     <li><a href="index.html#services">SERVICES</a></li>
