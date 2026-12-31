@@ -69,3 +69,32 @@ body .wa-pill img{width:32px;height:32px;filter:brightness(0) invert(1)}
       rgba(15,28,46,0) 100%);
   }
 }
+
+/* Opening intro: arch + doors */
+#intro{position:fixed;inset:0;z-index:30000;display:grid;place-items:center;text-align:center;overflow:hidden;color:#f5f1e9;font-family:'Jost',sans-serif}
+#intro::before,#intro::after{content:"";position:absolute;top:0;bottom:0;width:50.1%;background:#17283d;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .15s}
+#intro::before{left:0;border-right:1px solid #b49a6955}
+#intro::after{right:0}
+#intro>*{z-index:1;transition:opacity .35s}
+#intro.open{pointer-events:none}
+#intro.open>*{opacity:0}
+#intro.open::before{transform:translateX(-101%)}
+#intro.open::after{transform:translateX(101%)}
+.in-tl,.in-tr{position:absolute;top:34px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
+.in-tl{left:6vw;display:flex;align-items:center;gap:12px}
+.in-tl::before{content:"";width:28px;height:1px;background:#d2bd91}
+.in-tr{right:6vw;color:#d2bd91}
+.in-arch{position:relative;width:min(240px,34vh);aspect-ratio:260/320;margin:0 auto}
+.in-arch svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#b49a69;stroke-width:1.5}
+.in-arch path{stroke-dasharray:1;animation:inDraw 1s cubic-bezier(.6,0,.3,1) both}
+.in-arch path+path{animation-delay:.15s;opacity:.6}
+.in-logo{position:absolute;inset:11% 14% 6%;display:grid;place-items:center;padding:14px;background:#f5f1e9;border-radius:999px 999px 4px 4px;animation:inRise .7s .6s both}
+.in-logo img{width:100%;height:auto;object-fit:contain}
+#intro .in-tag{margin-top:26px;font:500 clamp(28px,4vw,40px) 'Cormorant Garamond',serif;color:#e8d9b5;animation:inRise .6s 1s both}
+#intro .in-sub{margin:10px 20px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c5cbd0;animation:inRise .6s 1.3s both}
+.in-skip{position:absolute;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));padding:12px 22px;background:transparent;color:#f5f1e9;border:1px solid #b49a6988;border-radius:99px;font:500 13px 'Jost',sans-serif;cursor:pointer}
+.in-skip:hover{background:#b49a69;color:#17283d}
+@keyframes inDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes inRise{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:600px){.in-tl,.in-tr{top:22px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
