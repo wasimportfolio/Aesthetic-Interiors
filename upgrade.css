@@ -18,34 +18,54 @@ html.lenis{scroll-behavior:auto;height:auto}
 
 #faq .lead{grid-column:2;margin:0 0 20px;color:#d9d4c7}
 
-/* Glass header */
-header{
-  background:rgba(245,241,233,.6);                 /* .6 = 60% color, 40% see-through */
-  backdrop-filter:blur(16px) saturate(160%);       /* pinnaadi irukuratha blur pannum */
-  -webkit-backdrop-filter:blur(16px) saturate(160%); /* Safari / iPhone */
-  border-bottom:1px solid rgba(180,154,105,.55);   /* gold edge */
-  box-shadow:0 8px 24px rgba(23,40,61,.12);        /* konjam lift aana feel */
-}
-header nav a:hover{color:#8a6d3b}
+/* Header: gold edge line */
+header{border-bottom:2px solid #b49a69}
 
-/* Hero image clear-ah theriya */
-#home .hero .ph::before{
-  background:linear-gradient(90deg,
-    rgba(15,28,46,.94) 0%,
-    rgba(15,28,46,.8) 32%,
-    rgba(15,28,46,.42) 55%,
-    rgba(15,28,46,.22) 75%,    /* right side-layum lite-ah dark */
-    rgba(15,28,46,.18) 100%);
-}
-#home .hero::after{display:none}   /* mela irukura gold glow-ah eduthurum */
-#home .hero .ph img{filter:brightness(1.1) contrast(1.05)}
+/* Services button center */
+#services .g3 + p{text-align:center}
 
-/* Mobile: text full width, so keezha irundhu dark */
-@media(max-width:900px){
+/* 7th card left side */
+#services .g3>.card:last-child{grid-column:auto!important}
+
+/* Small gold labels: ella section-layum ore style */
+body .about .kicker,
+body #contact .ckick,
+body #process .process-kicker{
+  color:#a0824a;
+  font:600 15px/1.5 'Jost',sans-serif;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+@media(max-width:600px){
+  body .about .kicker,body #contact .ckick,body #process .process-kicker{font-size:13px;letter-spacing:.12em}
+}
+
+/* Light sections-la paragraph color ore maari */
+#services .lead,#projects .lead,#about p:not(.kicker):not(.role),
+#why .lead,#why .f p,#start-price .lead,#process .lead,#process .step p,
+#reviews .rev p,#contact .info > p:not(.ckick){color:#59636b}
+
+/* WhatsApp round button */
+body .wa-pill{width:58px;height:58px;padding:0;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25);transition:transform .25s}
+body .wa-pill:hover{transform:scale(1.1)}
+body .wa-pill img{width:32px;height:32px;filter:brightness(0) invert(1)}
+@media(max-width:600px){body .wa-pill{display:none}}
+
+/* FAQ: heading + intro on the left */
+#faq .faq-head{grid-column:1;grid-row:1/span 20;position:sticky;top:120px}
+#faq .faq-head h2{position:static}
+#faq .faq-head .lead{margin:22px 0 0;max-width:340px}
+@media(max-width:800px){#faq .faq-head{position:static;margin-bottom:28px}#faq .faq-head h2{margin:0}}
+
+/* Hero: right side clear-ah */
+@media(min-width:901px){
   #home .hero .ph::before{
-    background:linear-gradient(0deg,
-      rgba(15,28,46,.92) 0%,
-      rgba(15,28,46,.7) 55%,
-      rgba(15,28,46,.35) 100%);
+    background:linear-gradient(90deg,
+      rgba(15,28,46,.94) 0%,
+      rgba(15,28,46,.78) 32%,
+      rgba(15,28,46,.3) 58%,
+      rgba(15,28,46,.05) 80%,
+      rgba(15,28,46,0) 100%);
   }
 }
