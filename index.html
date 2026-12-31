@@ -2952,6 +2952,33 @@ header .hlogo .lf{
 
 <body>
     <script>document.documentElement.classList.add('js')</script>
+    <div id="intro">
+        <span class="in-tl">Step Inside</span><span class="in-tr">AIS · Chennai</span>
+        <div class="in-mid">
+            <div class="in-arch">
+                <svg viewBox="0 0 260 320" aria-hidden="true">
+                    <path pathLength="1" d="M8 312V130a122 122 0 0 1 244 0V312Z"/>
+                    <path pathLength="1" d="M22 312V130a108 108 0 0 1 216 0V312"/>
+                </svg>
+                <div class="in-logo"><img src="images/logo.png" alt="Aesthetic Interior Studio"></div>
+            </div>
+            <p class="in-tag">Spaces That Inspire.</p>
+            <p class="in-sub">Kitchens · Wardrobes · Full Home · Commercial</p>
+        </div>
+        <button type="button" class="in-skip">Skip intro →</button>
+    </div>
+    <script>
+        (function () {
+            var el = document.getElementById('intro'), done = false;
+            function open() {
+                if (done) return; done = true;
+                el.classList.add('open');
+                setTimeout(function () { el.remove() }, 1300);
+            }
+            el.querySelector('.in-skip').onclick = open;
+            setTimeout(open, 2000);
+        })();
+    </script>
     <div id="bar"></div>
     <header>
         <div class="wrap nav">
